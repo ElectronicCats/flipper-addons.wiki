@@ -1,1 +1,1 @@
-Welcome to the flipper-shields wiki!
+Welcome to the Flipper Shields wiki!
