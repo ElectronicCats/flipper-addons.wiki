@@ -1,0 +1,1 @@
+Here you will find the installation guide to make the add-ons work!
