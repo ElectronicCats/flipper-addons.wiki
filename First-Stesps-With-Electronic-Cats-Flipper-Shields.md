@@ -16,4 +16,7 @@ There are two ways to install a different firmware to the Flipper, the qFlipper 
 
 ## 2. Download the latest version of the Unleashed firmware.
 
-This firmware adds new feature and improvements of original firmware components, with almost no UI changes. With this customized firmware you will have all the apps needed to make Electronic Cats Flipper Shields work in an easy way.
+This firmware adds new feature and improvements of original firmware components, with almost no UI changes. With this customized firmware you will have all the apps needed to make Electronic Cats Flipper Shields work easily.
+
+You can find the latest version of the firmware in the official GitHub repository here: [Unleashed Firmware by DarkFlippers](https://github.com/DarkFlippers/unleashed-firmware/releases/)
+
