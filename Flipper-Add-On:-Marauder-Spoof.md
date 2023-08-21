@@ -2,6 +2,15 @@ This add-on emerges from the fusion of our renowned MagSpoof variant with the ES
 
 This add-on incorporates the renowned MagSpoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct MagSpoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
 
+## What Marauder can do?
+
+WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 Marauder. Tailored WiFi packets are generated with the purpose of achieving distinct transmission objectives. 
+
+* Beacon Spam List. The ESP32 has the ability to send WiFi packets that are meticulously designed. In an occurrence of a beacon spam list attack, the ESP32 transmits beacon frames for every SSID present in its compilation of SSIDs.
+
+* Beacon Spam Random. The ESP32 possesses the capacity to dispatch WiFi packets that have been intricately designed. In the context of a beacon spam random attack, beacons are rapidly disseminated to all nearby devices with the intention of overwhelming their lists of accessible networks by introducing invalid access points.
+
+* Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” in the network listings of devices within the transmission's proximity.
 
 ## How does MagSpoof work?
 * Store all of your credit cards and mag stripes in one device.
@@ -9,4 +18,4 @@ This add-on incorporates the renowned MagSpoof functionality into the Flipper sy
 * Can disable Chip-and-PIN (code not included).
 * Supports all three magnetic stripe tracks, and even supports Track 1+2 simultaneously.
 * Simulates the swiping of a magnetic stripe card, either in one direction or in the opposite direction.
-* MagSpoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a magstripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
+* MagSpoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
