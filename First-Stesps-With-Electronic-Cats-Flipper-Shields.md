@@ -20,3 +20,4 @@ This firmware adds new feature and improvements of original firmware components,
 
 You can find the latest version of the firmware in the official GitHub repository here: [Unleashed Firmware by DarkFlippers](https://github.com/DarkFlippers/unleashed-firmware/releases/)
 
+You may find different variants of the same release, we recommend you read the meaning of each variant. The variant recommended is the base pack and the 
