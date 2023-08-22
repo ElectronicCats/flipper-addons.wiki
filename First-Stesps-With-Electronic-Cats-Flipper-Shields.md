@@ -55,4 +55,12 @@ You may find different variants of the same release, we recommend you read the m
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/31fd8f3d-49da-45a9-bac0-221ce1baf9bc" width=600>
 </p>
 
+7. Wait for the installation ends.
+8. You are done! 
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/715bbb62-b311-4e8c-83ed-7d53c92be8ff" width=600>
+</p>
+
+
 
