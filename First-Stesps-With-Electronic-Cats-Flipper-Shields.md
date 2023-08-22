@@ -36,6 +36,17 @@ You may find different variants of the same release, we recommend you read the m
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/cc807a6c-fe07-4fcd-b8fc-e37f36983de2" width=600>
 </p>
 
+**Hey! Stop here, It's Dangerous to go alone! Read this.** \
+**_qFlipper_** allow you to back up and restore your current firmware. If you care about your current firmware information it is better to create a backup to of it.
+
+To do this, go to the Advance Control section and then use the Backup & Restore tools
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/27c5e253-bc5b-4b37-b8ae-4810193511b8" width=600>
+</p>
+
+Now you can continue.
+
 3. Click on _**Install from file**_
 
 <p align="center">
