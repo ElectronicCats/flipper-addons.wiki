@@ -27,13 +27,13 @@ You may find different variants of the same release, we recommend you read the m
 1. Open _**qFlipper**_
 
 <p align="center">
-	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d4fc4d49-661e-48ed-a55a-7b8300d9bbd0" width=500>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d4fc4d49-661e-48ed-a55a-7b8300d9bbd0" width=600>
 </p>
 
 2. Connect your Flipper via USB to the computer. If qFlipper cannot recognize it close any other software instance that may use the Flipper like the Web Updater.
 
 <p align="center">
-	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/cc807a6c-fe07-4fcd-b8fc-e37f36983de2" width=500>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/cc807a6c-fe07-4fcd-b8fc-e37f36983de2" width=600>
 </p>
 
 3.
