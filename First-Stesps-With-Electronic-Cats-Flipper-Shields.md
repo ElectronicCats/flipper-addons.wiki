@@ -36,4 +36,23 @@ You may find different variants of the same release, we recommend you read the m
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/cc807a6c-fe07-4fcd-b8fc-e37f36983de2" width=600>
 </p>
 
-3.
+3. Click on _**Install from file**_
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/8a55c0b7-516c-4c63-a928-b752a4107d39" width=600>
+</p>
+
+4. Navigate to the folder path containing the firmware file and open the file.
+5. A pop-up window will appear, indicating that the file will be flashed to the flipper, click on **_INSTALL_**.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/df5d1b47-5a05-435a-9431-2747499994cb" width=600>
+</p>
+
+6. The installation will start immediately.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/31fd8f3d-49da-45a9-bac0-221ce1baf9bc" width=600>
+</p>
+
+
