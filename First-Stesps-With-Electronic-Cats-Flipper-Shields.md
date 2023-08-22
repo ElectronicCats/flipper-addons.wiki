@@ -80,6 +80,27 @@ Now you can continue.
 
 # Finding the Apps
 
-1. Unlock your Flipper
+1. Unlock your Flipper.
 
-![Screenshot-20230822-134408](https://github.com/ElectronicCats/flipper-shields/assets/107638696/65ef9074-5b90-4855-be9c-5c22af18e73b)
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/65ef9074-5b90-4855-be9c-5c22af18e73b" width=400>
+</p>
+
+2. Press the central pad button. Go to Apps.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/6c83ca0f-9d72-4940-a3e7-dc3e54036c41" width=400>
+</p>
+
+3. In the Apps folder open the **_GPIO_** folder.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/1ab758ce-e5b6-4f0d-a678-b23dccfa3085" width=400>
+</p>
+
+4. Open whichever app you want!
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/5be50d4a-6de3-4488-b624-fa09511f2f53" width=400>
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/798302a8-f11d-4884-bd0e-3359bc40f92b" width=400>
+</p>
