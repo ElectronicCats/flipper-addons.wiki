@@ -1,7 +1,8 @@
 # Flipper SubGiga
 
-![02 Flipper Add-On SubGhz_01](https://github.com/ElectronicCats/flipper-shields/assets/40640735/ae57fe7f-e420-447a-835b-bed9bebbe098)
-
+<p align="center">
+	<img src="https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_614/https://electroniccats.com/wp-content/uploads/2023/07/01.Flipper-Add-On-SubGhz.jpg" width=600>
+</p>
 
 # CC1101
 
