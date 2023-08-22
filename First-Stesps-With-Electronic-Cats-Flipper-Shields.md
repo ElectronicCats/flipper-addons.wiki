@@ -77,3 +77,9 @@ Now you can continue.
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/715bbb62-b311-4e8c-83ed-7d53c92be8ff" width=600>
 </p>
+
+# Finding the Apps
+
+1. Unlock your Flipper
+
+![Screenshot-20230822-134408](https://github.com/ElectronicCats/flipper-shields/assets/107638696/65ef9074-5b90-4855-be9c-5c22af18e73b)
