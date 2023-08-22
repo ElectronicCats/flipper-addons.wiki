@@ -22,7 +22,7 @@ You can find the latest version of the firmware in the official GitHub repositor
 
 You may find different variants of the same release, we recommend you read the meaning of each variant. The variant recommended and used for this guide is the variant `n` and `e`.
 
-## Time to flash.
+## 3. Time to flash.
 
 1. Open _**qFlipper**_
 
