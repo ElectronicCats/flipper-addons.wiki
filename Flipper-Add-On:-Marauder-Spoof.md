@@ -20,14 +20,14 @@ WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 
 ## Update the ESP32-S3 Marauder firmware.
 As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications. 
 
-**Note**: all the process and tools are taken from the GitHub repository [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder).
+> **Note**: all the process and tools are taken from the GitHub repository [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder).
 
 Follow the next steps to perform firmware updates:
 
 1. Go to the [Web Updater](https://esp.huhn.me/).
 
 <p align="center">
-	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ed20b8b6-321a-4d0c-8ff8-6ee6ca2b147e" width=600>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ed20b8b6-321a-4d0c-8ff8-6ee6ca2b147e" width=900>
 </p>
 
 2. Attach the Marauder Spoof add-on to the flipper. 
@@ -37,6 +37,9 @@ Follow the next steps to perform firmware updates:
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/01a3a579-4aad-4cbe-b7d8-7e76d97bad2f" width=600>
 </p>
+
+> **Note: If the ESP32-S3 is not able to connect, perform the following combination of buttons while the board is attached and plugged: Press and hold GPIO button, then press Reset and release it, finally, release the GPIO button.**
+
 
 3. Use the following table to select the appropriate files and place them at the corresponding address.
 
@@ -48,7 +51,7 @@ Follow the next steps to perform firmware updates:
 |Firmware|[0X10000](https://github.com/justcallmekoko/ESP32Marauder/releases/latest)|
 
 <p align="center">
-	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/60689e78-99ff-41f2-aace-d2bd90d8582c" width=600>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/60689e78-99ff-41f2-aace-d2bd90d8582c" width=900>
 </p>
 
 4. Click on _PROGRAM_. A confirmation pop-up window will appear, click on _CONTINUE_.
@@ -57,7 +60,7 @@ Follow the next steps to perform firmware updates:
 6. Once the update has finalized, press the reset button.
 
 <p align="center">
-	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/c3d0632e-5765-44a0-a9a0-c17c51f61770" width=600>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/c3d0632e-5765-44a0-a9a0-c17c51f61770" width=900>
 </p>
 
 Now you can unplug the USB cable and you are ready!
