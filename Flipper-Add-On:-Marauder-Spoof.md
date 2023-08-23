@@ -34,6 +34,10 @@ Follow the next steps to perform firmware updates:
 
 3. Plug the USB cable to the USB-C port of the Add-on, click connect.
 
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/01a3a579-4aad-4cbe-b7d8-7e76d97bad2f" width=600>
+</p>
+
 3. Use the following table to select the appropriate files and place them at the corresponding address.
 
 |            |  Flipper Zero Multi Board S3 | 
