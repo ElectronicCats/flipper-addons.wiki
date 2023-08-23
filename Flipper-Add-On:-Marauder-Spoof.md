@@ -17,10 +17,28 @@ WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 
 
 * Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” in the network listings of devices within the transmission's proximity.
 
-## Update the ESP32Marauder firmware.
-As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications.
+## Update the ESP32-S3 Marauder firmware.
+As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications. 
+
+**Note**: all the process and tools are taken from the GitHub repository [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder).
 
 Follow the next steps to perform firmware updates:
+
+1. Go to the [Web Updater](https://esp.huhn.me/).
+
+2. Attach the Marauder Spoof add-on to the flipper. 
+
+3. Plug the USB cable to the USB-C port of the Add-on, click connect.
+
+3. Use the following table to select the appropriate files and place them at the corresponding address.
+
+|            |  Flipper Zero Multi Board S3 | 
+| ---------- | -------------------------------- |
+|Bootloader|[0x0](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/esp32_marauder.ino.bootloader.bin)|
+|Partitions|[0x8000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/esp32_marauder.ino.partitions.bin)|
+|Boot App|[0xE000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/boot_app0.bin)|
+|Firmware|[0X10000](https://github.com/justcallmekoko/ESP32Marauder/releases/latest)|
+
 
 # How does MagSpoof work?
 * Store all of your credit cards and mag stripes in one device.
