@@ -32,7 +32,7 @@ Follow the next steps to perform firmware updates:
 
 2. Attach the Marauder Spoof add-on to the flipper. 
 
-3. Plug the USB cable to the USB-C port of the Add-on, click connect.
+3. Plug the USB cable to the USB-C port of the Add-on, click connect. A pop-up menu will appear, select the correct board and port.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/01a3a579-4aad-4cbe-b7d8-7e76d97bad2f" width=600>
@@ -47,7 +47,20 @@ Follow the next steps to perform firmware updates:
 |Boot App|[0xE000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/boot_app0.bin)|
 |Firmware|[0X10000](https://github.com/justcallmekoko/ESP32Marauder/releases/latest)|
 
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/60689e78-99ff-41f2-aace-d2bd90d8582c" width=600>
+</p>
 
+4. Click on _PROGRAM_. A confirmation pop-up window will appear, click on _CONTINUE_.
+
+5. The update will start immediately. **Do not disconnect the USB cable or detach the add-on from the flipper while updating**.
+6. Once the update has finalized, press the reset button.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/c3d0632e-5765-44a0-a9a0-c17c51f61770" width=600>
+</p>
+
+Now you can unplug the USB cable and you are ready!
 # How does MagSpoof work?
 * Store all of your credit cards and mag stripes in one device.
 * Works on traditional mag stripe readers wirelessly (no NFC/RFID required).
