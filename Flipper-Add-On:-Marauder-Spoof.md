@@ -7,7 +7,7 @@ This add-on emerges from the fusion of our renowned MagSpoof variant with the ES
 
 This add-on incorporates the renowned MagSpoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct MagSpoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
 
-## What Marauder can do?
+# What Marauder can do?
 
 WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 Marauder. Tailored WiFi packets are generated with the purpose of achieving distinct transmission objectives. 
 
@@ -17,7 +17,12 @@ WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 
 
 * Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” in the network listings of devices within the transmission's proximity.
 
-## How does MagSpoof work?
+## Update the ESP32Marauder firmware.
+As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications.
+
+Follow the next steps to perform firmware updates:
+
+# How does MagSpoof work?
 * Store all of your credit cards and mag stripes in one device.
 * Works on traditional mag stripe readers wirelessly (no NFC/RFID required).
 * Can disable Chip-and-PIN (code not included).
