@@ -13,3 +13,14 @@ A highly customizable baseband modem is included inside the RF transceiver. With
 This device offers exceptional RF performance with high sensitivity (-116 dBm at 433 MHz and 0.6 kBaud, -112 dBm at 868 MHz and 1.2 kBaud) and low current consumption (14.7 mA at 868 MHz and 1.2 kBaud).
 
 Frequency bands covered are 300-348 MHz, 387-464 MHz, and 779-928 MHz, and it allows programmable output power up to +12 dBm for all supported frequencies.
+
+# LoRa SX1262
+
+This Semtech device is a Long Range, Low Power, sub-GHz half-duplex RF Transceiver.
+Designed for long battery life with just 4.2 mA of active receive current consumption. It is able to transmit up to +22 dBm thanks to its integrated power amplifiers.
+The continuous frequency coverage from 150 MHz to 960 MHz allows the support of all major sub-GHz ISM bands around the world.
+
+This device is designed to comply with the physical layer requirements of the LoraWAN specification released by the LoRa Alliance.
+
+
+
