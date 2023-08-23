@@ -40,9 +40,9 @@ You may find different variants of the same release, we recommend you read the m
 ***
 
 **Hey! Stop here, It's Dangerous to go alone! Read this.** \
-**_qFlipper_** allow you to back up and restore your current firmware. If you care about your current firmware information it is better to create a backup to of it.
+**_qFlipper_** allows you to back up and restore your firmware. If in doubt, back up!
 
-To do this, go to the Advance Control section and then use the Backup & Restore tools
+Go to the _Advance Control_ section and then use the Backup & Restore tools
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/27c5e253-bc5b-4b37-b8ae-4810193511b8" width=600>
