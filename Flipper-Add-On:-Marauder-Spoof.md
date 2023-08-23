@@ -26,6 +26,10 @@ Follow the next steps to perform firmware updates:
 
 1. Go to the [Web Updater](https://esp.huhn.me/).
 
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ed20b8b6-321a-4d0c-8ff8-6ee6ca2b147e" width=600>
+</p>
+
 2. Attach the Marauder Spoof add-on to the flipper. 
 
 3. Plug the USB cable to the USB-C port of the Add-on, click connect.
