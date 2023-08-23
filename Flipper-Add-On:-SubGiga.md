@@ -14,6 +14,8 @@ This device offers exceptional RF performance with high sensitivity (-116 dBm at
 
 Frequency bands covered are 300-348 MHz, 387-464 MHz, and 779-928 MHz, and it allows programmable output power up to +12 dBm for all supported frequencies.
 
+Read more of its characteristics in the [datasheet.](https://www.ti.com/lit/ds/symlink/cc1101.pdf)
+
 # LoRa SX1262
 
 This Semtech device is a Long Range, Low Power, sub-GHz half-duplex RF Transceiver.
@@ -21,6 +23,8 @@ Designed for long battery life with just 4.2 mA of active receive current consum
 The continuous frequency coverage from 150 MHz to 960 MHz allows the support of all major sub-GHz ISM bands around the world.
 
 This device is designed to comply with the physical layer requirements of the LoraWAN specification released by the LoRa Alliance.
+
+You can read more about all its features on its [datasheet.](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R000000Un7F/yT.fKdAr9ZAo3cJLc4F2cBdUsMftpT2vsOICP7NmvMo)
 
 
 
