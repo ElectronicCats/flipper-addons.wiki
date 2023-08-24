@@ -1,5 +1,5 @@
 <p align="center">
-	<img src="https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_614/https://electroniccats.com/wp-content/uploads/2023/07/01.Flipper-Add-On-Marauder_Spoof.jpg" width=600>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/57f0e72d-e7b1-4538-8aaf-9c5c2a05b529" width=600>
 </p>
 
 <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/">
