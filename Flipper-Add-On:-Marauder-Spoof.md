@@ -2,6 +2,12 @@
 	<img src="https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_614/https://electroniccats.com/wp-content/uploads/2023/07/01.Flipper-Add-On-Marauder_Spoof.jpg" width=600>
 </p>
 
+<a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/">
+ <p align="center">
+  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"  />
+  </p>
+</a>
+
 
 This add-on emerges from the fusion of our renowned MagSpoof variant with the ESP32-S3 module, seamlessly infused with the Marauder. A suite of WiFi/Bluetooth offensive and defensive tools, all meticulously tailored for the ESP32 platform.
 
