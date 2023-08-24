@@ -1,7 +1,7 @@
 # Flipper SubGiga
 
 <p align="center">
-	<img src="https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_614/https://electroniccats.com/wp-content/uploads/2023/07/01.Flipper-Add-On-SubGhz.jpg" width=600>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6" width=600>
 </p>
 
                                              Find yours in our official store!
