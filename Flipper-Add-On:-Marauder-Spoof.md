@@ -25,6 +25,8 @@ You can find a list of the workflow examples in the original Marauder repository
 Also, you can Marauder's capabilities here: 
 * [justcallmekoko/ESP32Marauder/wiki/wifi/](https://github.com/justcallmekoko/ESP32Marauder/wiki/wifi)
 
+It is important to keep the Marauder updated to the latest version to ensure the correct functionality.
+
 ## Update the ESP32-S3 Marauder firmware.
 As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications. 
 
@@ -57,6 +59,8 @@ Follow the next steps to perform firmware updates:
 |Partitions|[0x8000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/esp32_marauder.ino.partitions.bin)|
 |Boot App|[0xE000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/boot_app0.bin)|
 |Firmware|[0X10000](https://github.com/justcallmekoko/ESP32Marauder/releases/latest)|
+
+> **Note:** You can find the table and files updated to the latest version on the original wiki repository here: [justcallmekoko/ESP32Marauder/wiki/update-firmware/](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware), use the files and address listed for the _Flipper Zero MultiBoard S3_.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/60689e78-99ff-41f2-aace-d2bd90d8582c" width=900>
