@@ -17,7 +17,7 @@ WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 
 
 * Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” in the network listings of devices within the transmission's proximity.
 
-## How Marauder works?
+## How does Marauder works?
 You can find a list of the workflow examples in the original Marauder repository to understand the process for carrying out various attacks and other admin actions. 
 
 * [justcallmekoko/ESP32Marauder/wiki/workflow-examples/](https://github.com/justcallmekoko/ESP32Marauder/wiki/workflow-examples)
@@ -76,6 +76,7 @@ Follow the next steps to perform firmware updates:
 </p>
 
 Now you can unplug the USB cable and you are ready!
+
 # How does MagSpoof work?
 * Store all of your credit cards and mag stripes in one device.
 * Works on traditional mag stripe readers wirelessly (no NFC/RFID required).
@@ -83,3 +84,5 @@ Now you can unplug the USB cable and you are ready!
 * Supports all three magnetic stripe tracks, and even supports Track 1+2 simultaneously.
 * Simulates the swiping of a magnetic stripe card, either in one direction or in the opposite direction.
 * MagSpoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
+
+For more information visit the Magspoof section here: Coming soon!
