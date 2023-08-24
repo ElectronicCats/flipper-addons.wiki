@@ -4,6 +4,9 @@
 	<img src="https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_614/https://electroniccats.com/wp-content/uploads/2023/07/01.Flipper-Add-On-SubGhz.jpg" width=600>
 </p>
 
+
+This addon allows us to analyze and view IoT traffic in the SubGigaHz band. In addition to adding an extra CC1101 to our beloved Flipper adds a LoRa SX1272 chip. 
+
 # CC1101
 
 The low-cost CC1101 sub-1 GHz transceiver is developed for very low-power wireless applications. 
