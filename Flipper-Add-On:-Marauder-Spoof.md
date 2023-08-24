@@ -17,6 +17,14 @@ WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 
 
 * Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” in the network listings of devices within the transmission's proximity.
 
+## How Marauder works?
+You can find a list of the workflow examples in the original Marauder repository to understand the process for carrying out various attacks and other admin actions. 
+
+* [justcallmekoko/ESP32Marauder/wiki/workflow-examples/](https://github.com/justcallmekoko/ESP32Marauder/wiki/workflow-examples)
+
+Also, you can Marauder's capabilities here: 
+* [justcallmekoko/ESP32Marauder/wiki/wifi/](https://github.com/justcallmekoko/ESP32Marauder/wiki/wifi)
+
 ## Update the ESP32-S3 Marauder firmware.
 As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications. 
 
