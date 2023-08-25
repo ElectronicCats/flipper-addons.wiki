@@ -7,10 +7,14 @@
 <p align="center">
 <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
   <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
-  <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
-  <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
-  </p>
 </a>
+<a href="https://electroniccats.com/store/flipper-add-on-subghz/"> 
+  <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
+</a>
+<a href="https://electroniccats.com/store/flipper-add-on-magspoof/"> 
+  <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
+</a>
+</p>
 
 
 Our collection of add-ons for Flipper, electronic boards that add extra functions to the most famous hacking board.
