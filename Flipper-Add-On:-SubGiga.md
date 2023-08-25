@@ -4,12 +4,6 @@
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6" width=600>
 </p>
 
-<a href="https://electroniccats.com/store/flipper-add-on-subghz/">
-  <p align="center">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104" />
-  </p>
-</a>
-
 This addon allows us to analyze and view IoT traffic in the SubGigaHz band. In addition to adding an extra CC1101 to our beloved Flipper adds a LoRa SX1272 chip. 
 Both chips are used as transceivers. You will be able to analyze the traffic of the signals and even replicate it to the final device meant to execute a task.
 
