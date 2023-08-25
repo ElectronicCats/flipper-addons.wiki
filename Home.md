@@ -6,9 +6,9 @@
 
 <p align="center">
 <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"/>
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"/>
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"/>
+  <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"/>
+  <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"/>
+  <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"/>
   </p>
 </a>
 
