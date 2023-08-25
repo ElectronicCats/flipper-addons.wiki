@@ -14,7 +14,7 @@ Addons are electronic devices that can be connected to the Flipper to add new fe
 
 Flipper comes with a default and official firmware which includes really useful and funny features, but this firmware limit us to the default applications.
 
-In order to make the Electronic Cats Flipper Shield the flipper must have the “Unleashed” firmware.
+In order to make the Electronic Cats Flipper Shield the flipper must have the _**Unleashed**_ firmware.
 
 ## Flash _**Unleashed**_ firmware
 
