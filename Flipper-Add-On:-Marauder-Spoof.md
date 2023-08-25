@@ -8,6 +8,9 @@ This add-on incorporates the renowned Magspoof functionality into the Flipper sy
 
 ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth support. The Bluetooth Low Energy subsystem supports long range through Coded PHY and advertisement extension. It also supports higher transmission speed and data throughput, with 2 Mbps PHY. Both Wi-Fi and Bluetooth LE have superior RF performance that is maintained even at high temperatures.
 
+## Need a case?
+[@Gino-Tonic](https://github.com/Gino-Tonic) has shared with us his 3D designed case ready to be 3D printed. You can find the STL file in this repository [issue #2](https://github.com/ElectronicCats/flipper-shields/issues/2).
+
 # What Marauder can do?
 
 WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 Marauder. Tailored WiFi packets are generated with the purpose of achieving distinct transmission objectives. 
