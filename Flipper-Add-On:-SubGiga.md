@@ -1,5 +1,3 @@
-# Flipper SubGiga
-
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6" width=600>
 </p>
