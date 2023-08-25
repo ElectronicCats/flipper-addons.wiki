@@ -103,5 +103,5 @@ In the menu above, we set the frequency to the known one. Then, going back to th
  </p>
 </a>
 
-                                        Near the sensor
+                                                  Near the sensor
 
