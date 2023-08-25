@@ -1,7 +1,7 @@
 **Welcome to the Flipper Shields wiki!**
 
 <p align="center">
-	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/6a808ad7-dbad-47d1-88da-059df876c544" width=1500>
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/6a808ad7-dbad-47d1-88da-059df876c544" width="100%">
 </p>
 
 <p align="center">
