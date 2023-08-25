@@ -63,6 +63,18 @@ Change to "External Module" mode on Module:
 
 Now you are all set to test your Sub-GHz Add-On. Let's start with the Spectrum Analyzer. You need to navigate through Apps > Sub-GHz > Spectrum Analyzer. You will see the following screen:
 
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/122187221/30facefe-e01f-44b9-bf44-5955913d5c4f" height="200" />
+ </p>
+</a>
+
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/122187221/1b3373d9-7c0c-4146-b2ae-d59a5601d61a" height="200" />
+ </p>
+</a>
+
 You can use the arrow buttons on the panel to move through the different frequencies. In this example case, we are analyzing a known 315 GHz signal, so we moved to this value on the graph. Once the device triggers the signal, it is shown in the Spectrum Analyzer graph:
 
 <a>
