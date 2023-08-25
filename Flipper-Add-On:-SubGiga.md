@@ -2,7 +2,7 @@
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6" width=600>
 </p>
 
-This addon allows us to analyze and view IoT traffic in the SubGigaHz band. In addition to adding an extra CC1101 to our beloved Flipper adds a LoRa SX1272 chip. 
+This addon allows us to analyze and view IoT traffic in the Sub-GHz band. In addition to adding an extra CC1101 to our beloved Flipper adds a LoRa SX1272 chip. 
 Both chips are used as transceivers. You will be able to analyze the traffic of the signals and even replicate it to the final device meant to execute a task.
 
 ## CC1101
@@ -34,3 +34,14 @@ Find the schematics here → https://github.com/ElectronicCats/flipper-shields/t
 ## Connecting your Add-On to Flipper
 
 ## Testing Applications
+
+The first step for testing the applications included in the flashed firmware is configuring your flipper to work with the Add-On.
+
+In the main menu, go to the Sub-GHz option:
+
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/122187221/b9b3d2e0-28c6-4092-aeb5-41b0a1f16d48" height="300" />
+ </p>
+</a>
+
