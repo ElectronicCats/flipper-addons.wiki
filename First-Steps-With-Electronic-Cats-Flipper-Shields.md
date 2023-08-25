@@ -1,12 +1,24 @@
-Here you will find the installation guide to make the add-ons work!
+Here you will find the installation guide to make the add-ons work and more information about the Flipper add-ons!
+
+# Flipper GPIO pins and Add-ons
+
+Flipper's GPIO pins (General Purpose Input/Output) are a way to control external devices. These pins can be used to control the on/off state of devices, read data from devices, or send data to devices.
+
+<p align="center">
+	<img src="https://cdn.flipperzero.one/Flipper_Zero_GPIO_Pinout_v2.jpg" width=500>
+</p>
+
+Addons are electronic devices that can be connected to the Flipper to add new features. Addons connect to the Flipper's GPIO pins.
+
+# Flipper Firmware
 
 Flipper comes with a default and official firmware which includes really useful and funny features, but this firmware limit us to the default applications.
 
 In order to make the Electronic Cats Flipper Shield the flipper must have the “Unleashed” firmware.
 
-# Flash _**Unleashed**_ firmware
+## Flash _**Unleashed**_ firmware
 
-## 1. Download and install _qFlipper_
+### 1. Download and install _qFlipper_
 There are two ways to install a different firmware to the Flipper, the _qFlipper_ tool or via the Mobile App. We highly recommend you perform this update with the qFlipper tool which can be downloaded from the official Flipper Zero website here: 
 * https://flipperzero.one/update
  
@@ -14,7 +26,7 @@ There are two ways to install a different firmware to the Flipper, the _qFlipper
 	<img src="https://thumb.tildacdn.com/tild3461-3238-4636-a366-623436363035/-/resize/544x/-/format/webp/mainpic_1.png" width=500>
 </p>
 
-## 2. Download the latest version of the _Unleashed_ firmware.
+### 2. Download the latest version of the _Unleashed_ firmware.
 
 This firmware adds new feature and improvements of original firmware components, with almost no UI changes. With this customized firmware you will have all the apps needed to make Electronic Cats Flipper Shields work easily.
 
@@ -22,7 +34,7 @@ You can find the latest version of the firmware in the official GitHub repositor
 
 You may find different variants of the same release, we recommend you read the meaning of each variant. The variant recommended and used for this guide is the variant `n` and `e`.
 
-## 3. Time to flash.
+### 3. Time to flash.
 
 1. Open _**qFlipper**_
 
@@ -78,7 +90,7 @@ Now you can continue.
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/715bbb62-b311-4e8c-83ed-7d53c92be8ff" width=600>
 </p>
 
-# Finding the Apps
+## Finding the Apps
 
 1. Unlock your Flipper.
 
