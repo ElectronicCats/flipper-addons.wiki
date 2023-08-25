@@ -1,4 +1,3 @@
-# Flipper Add-On Magspoof
 <p align="center">
 <img src="https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_614/https://electroniccats.com/wp-content/uploads/2023/07/01.Flipper-Add-On-Magspoof.jpg" width=600>
 <p>
