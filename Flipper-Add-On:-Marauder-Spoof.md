@@ -2,13 +2,6 @@
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/57f0e72d-e7b1-4538-8aaf-9c5c2a05b529" width=600>
 </p>
 
-<a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/">
- <p align="center">
-  <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" height="104"  />
-  </p>
-</a>
-
-
 This add-on emerges from the fusion of our renowned Magspoof variant with the ESP32-S3 module, seamlessly infused with the Marauder. A suite of WiFi/Bluetooth offensive and defensive tools, all meticulously tailored for the ESP32 platform.
 
 This add-on incorporates the renowned Magspoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct Magspoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
