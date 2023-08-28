@@ -87,3 +87,40 @@ You must download the TestMagstripe.mag file from [Templates of Cards](https://g
 
 ![image](https://github.com/ElectronicCats/flipper-shields/assets/44976441/6f139191-5b1c-4eb6-9e92-fdc6e370a546)
 
+### 3. Test your Flipper Add-On Magspoof.
+
+In the Apps folder open the GPIO folder.
+
+![image](https://github.com/ElectronicCats/flipper-shields/assets/44976441/4746e883-a7a8-4eb1-8694-1c9649811649)
+
+Open Magspoof app:
+
+![App](https://github.com/ElectronicCats/flipper-shields/assets/44976441/c5a9e60c-e052-457c-a494-0819dd71c9e9)
+
+Open Saved Cards folder
+
+![Magspoof_menu](https://github.com/ElectronicCats/flipper-shields/assets/44976441/46fe4a56-4dc2-4b3d-ab9e-7589f1627b9a)
+
+Select the file that you create before.
+
+![SelectCard](https://github.com/ElectronicCats/flipper-shields/assets/44976441/ab575519-a11e-4f4c-910b-83b13c698be4)
+
+
+You can choose Emulate (WIP), to emulate the card, Delete to delete the file of your card and last se the information of your file.
+
+![Emultae](https://github.com/ElectronicCats/flipper-shields/assets/44976441/a3f614e8-a069-4c17-b41b-34271d15315c)
+
+Here you can emulate a card (pressing Send) or you can config your emulation (pressing Config)
+
+![Track_Information](https://github.com/ElectronicCats/flipper-shields/assets/44976441/07249504-6ba6-4c65-ad29-69d7fa9c477f)
+
+In "Config" you can modify the way in which you will emulate your card, you can configure the way of communication for your Add-On, but for our Add-On it must be kept in GPIO.
+
+You can also modify the information that will be emulated, but the most common is to only emulate track 1 and track 2 of your card.
+
+![Basic_Configuration](https://github.com/ElectronicCats/flipper-shields/assets/44976441/0fc54440-300e-4bc9-8784-e9e5bb667c16)
+
+You can also change the emulation speed or time, but it is recommended not to raise or lower it so much, because it could stop emulating the signal correctly.
+
+
+
