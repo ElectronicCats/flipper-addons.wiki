@@ -46,3 +46,6 @@ Making a comparison with the numbers in the front of the card, they are the same
 Front of card:
 
 ![image](https://github.com/ElectronicCats/flipper-shields/assets/44976441/b8f73c7d-db42-4874-9692-b3ae63031b51)
+
+## First steps with the Flipper Add-On Magspoof
+You have to have the Flipper Unleashed Firmware installed, if you do not have it yet, please follow the [First Steps With Electronic Cats Flipper Shields](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields).
