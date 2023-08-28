@@ -67,7 +67,9 @@ Open a notepad application on your computer.
 
 Swipe your card through the card reader, so the magstripe will be read. Notice that a chain of characters will appear on the Notepad. These characters correspond to the data read from tracks 1 and 2 on the magstripe. Keep an eye on them, you will need them in the following steps.
 
-![image](https://github.com/ElectronicCats/flipper-shields/assets/44976441/0f062547-33ed-4871-a692-18eb2dac738d)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/122187221/227060577-82c45c02-0775-4d37-9061-061b46115993.jpg" height="400" />
+ </p>
 
 ![image](https://github.com/ElectronicCats/flipper-shields/assets/44976441/34df4c1c-1b03-48eb-bcfa-478630b97e4c)
 
