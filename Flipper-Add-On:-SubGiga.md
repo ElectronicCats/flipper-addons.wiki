@@ -54,7 +54,7 @@ In the main menu, go to the Sub-GHz option:
  </p>
 </a>
 
-In the next menu, go to Radio Options:
+In the next menu, go to Radio Settings:
 
 <a>
  <p align="center">
