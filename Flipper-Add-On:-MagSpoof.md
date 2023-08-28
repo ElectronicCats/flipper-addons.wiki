@@ -1,7 +1,6 @@
 <p align="center">
-<img src="https://sp-ao.shortpixel.ai/client/to_webp,q_lossy,ret_img,w_570,h_614/https://electroniccats.com/wp-content/uploads/2023/07/01.Flipper-Add-On-Magspoof.jpg" width=600>
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ae4eff6c-743c-44c2-b9fe-d8a746fea47f" width=600>
 <p>
-
 
 
 This add-on adds the function of the famous Magspoof to Flipper, we use the same components and improvements that have our versions of Magspoof, now adapted to Flipper.
