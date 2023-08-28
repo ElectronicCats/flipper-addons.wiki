@@ -4,6 +4,7 @@
 
 This addon allows you to analyze and view IoT traffic in the Sub-GHz band. In addition to adding an extra CC1101 to our beloved Flipper adds a LoRa SX1272 chip. 
 Both chips are used as transceivers. You will be able to analyze the traffic of the signals and even replicate it to the final device meant to execute a task.
+This Add-On specifically works with SX1272 firmware.
 
 ## CC1101
 
@@ -17,7 +18,7 @@ Frequency bands covered are 300-348 MHz, 387-464 MHz, and 779-928 MHz, and it al
 
 Read more of its characteristics in the [datasheet.](https://www.ti.com/lit/ds/symlink/cc1101.pdf)
 
-## LoRa SX1262
+## LoRa SX1272
 
 This Semtech device is a Long Range, Low Power, sub-GHz half-duplex RF Transceiver.
 Designed for long battery life with just 4.2 mA of active receive current consumption. It is able to transmit up to +22 dBm thanks to its integrated power amplifiers.
@@ -32,6 +33,14 @@ You can read more about all its features on its [datasheet.](https://semtech.my.
 Find the schematics here → https://github.com/ElectronicCats/flipper-shields/tree/main/FLIPPER_Subg
 
 ## Connecting your Add-On to Flipper
+
+<a>
+ <p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/122187221/cf1f265a-856b-4f2b-984f-56de03824cbd" height="400" />
+ </p>
+</a>
+
+Use the pin headers to plug your Add-On to your Flipper.
 
 ## Testing Applications
 
