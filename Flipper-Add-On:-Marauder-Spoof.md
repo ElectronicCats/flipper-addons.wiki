@@ -19,14 +19,14 @@ WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 
 
 * Beacon Spam Random. The ESP32 possesses the capacity to dispatch WiFi packets that have been intricately designed. In the context of a beacon spam random attack, beacons are rapidly disseminated to all nearby devices with the intention of overwhelming their lists of accessible networks by introducing invalid access points.
 
-* Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” in the network listings of devices within the transmission's proximity.
+* Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” by Rick Astley in the network listings of devices within the transmission's proximity.
 
 ## How does Marauder works?
 You can find a list of the workflow examples in the original Marauder repository to understand the process for carrying out various attacks and other admin actions. 
 
 * [justcallmekoko/ESP32Marauder/wiki/workflow-examples/](https://github.com/justcallmekoko/ESP32Marauder/wiki/workflow-examples)
 
-Also, you can Marauder's capabilities here: 
+Also, you can see Marauder's capabilities here: 
 * [justcallmekoko/ESP32Marauder/wiki/wifi/](https://github.com/justcallmekoko/ESP32Marauder/wiki/wifi)
 
 It is important to keep the Marauder updated to the latest version to ensure the correct functionality.
