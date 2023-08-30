@@ -52,10 +52,10 @@ Follow the next steps to perform firmware updates:
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/01a3a579-4aad-4cbe-b7d8-7e76d97bad2f" width=600>
 </p>
 
-> **Note: If the ESP32-S3 is not able to connect, perform the following combination of buttons while the board is attached and plugged: Press and hold GPIO button, then press Reset and release it, finally, release the GPIO button.**
+> **Note: If the ESP32-S3 is not able to connect, perform the following combination of buttons while the board is attached and plugged: Press and hold GPIO button, then press Reset and release it, lastly, release the GPIO button.**
 
 
-3. Use the following table to select the appropriate files and place them at the corresponding address.
+3. Use the following table to select the appropriate files and place them at the corresponding addresses.
 
 |            |  Flipper Zero Multi Board S3 | 
 | ---------- | -------------------------------- |
