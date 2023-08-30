@@ -28,9 +28,8 @@ With this option you can see the log of the attacks, configuration and more you 
 Does a scan of wireless access points and saves them to a list to be used in future operations.
 
 ### 3. SSID
-Generate or remove SSIDs for beacon spam attacks.
+Generate or remove SSIDs for beacon spam attacks. In this menu you will have three additional options:
 
-In this menu you will have three additional options, add rand, add name, remove.
 * **add rand**: which stands for add random, generate random SSIDs and adds them to the SSID list.
 
 <p align="center">
@@ -51,15 +50,28 @@ In this menu you will have three additional options, add rand, add name, remove.
 
 * **remove**: remove the SSID in the defined index number from the list of SSIDs.
 
-### List
-Get full list of access points scanned or SSIDs added with [ssid]().
-
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/4fa87cf2-4891-44ab-84c7-e6d6e20904bc" width=400>
         <div align="center">
          <sup><sub>Example: Removes SSID at index 2 from the list of SSIDs</sub></sup>
         </div>
 </p>
+
+### 4. List
+Get full list of access points scanned or SSIDs added with [ssid](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-Marauder-Spoof#3-ssid). Each access point, ssid or station listed is linked to a list number, this will allow us to select an item from a list for future attacks. In this menu you will have three additional options:
+
+* **ap**: list of access point.
+* **ssid**: list of ssids added with ssid.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/7f5b7282-3014-4560-9265-688386544df5" width=400>
+        <div align="center">
+         <sup><sub>Example: ecats SSID listed previously added with ssid</sub></sup>
+        </div>
+</p>
+
+* **station**: list of stations.
+
 
 
 
