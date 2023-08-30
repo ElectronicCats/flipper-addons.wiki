@@ -86,6 +86,24 @@ Select or deselect access points and/or stations for targeted attacks. You must 
         </div>
 </p>
 
+### 6. Clear list
+Clears the list of scanned access points or SSIDs from [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan), and [ssid](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#3-ssid). It is important to note if the list of access points is cleared, the list of stations will be cleared as well.
+
+### 7. Attack 
+Transmit WiFi frames with specific target or broadcast.In this menu you will have three additional options:
+
+* **deauth**: in a deauthentication attack, a target access point is specified as the source address of each deauthentication frame sent. The destination address of these frames is set to broadcast. The intention is for all stations connected to the target access point to be removed from that network.
+Before executing deauth flood attack on the ESP32 Marauder, you must build a list of available access points and select which access points to target. See [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan) and [select](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#5-select) for more details on how to build a target list.
+
+Once a proper target list has been built, a deauth attack can be executed.
+
+* **probe**: it broadcasts a lot of probe requests with a selected AP or SSID. This can be used to confuse probe request sniffers. Before executing probe request flood attack on the ESP32 Marauder, you must build a list of available access points and select which access points to target. See [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan) and [select](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#5-select) for more details on how to build a target list.
+
+Once a proper target list has been built, a probe request flood can be executed.
+
+* **rickroll**: broadcasts a lot of access points with sections of the well-known song. :trollface: 
+
+
 
 
 
