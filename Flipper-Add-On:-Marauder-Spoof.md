@@ -21,6 +21,8 @@ Marauder application has different options and menus that may be confusing, here
 
 First let's get in the Marauder application, go to `Apps > GPIO > [ESP32] WiFi Marauder`, you can visualize these steps in the [Finding the Apps section](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields#finding-the-apps).
 
+> Note: to save the changes use the **save** button in the flipper keyboard!
+
 ### 1. View Log from
 With this option you can see the log of the attacks, configuration and more you have made using the Marauder app.
 
@@ -71,6 +73,18 @@ Get full list of access points scanned or SSIDs added with [ssid](https://github
 </p>
 
 * **station**: list of stations.
+
+### 5. Select
+Select or deselect access points and/or stations for targeted attacks. You must provide a comma separated list of indices of the desired access points and/or stations from [list](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#4-list). Same as list you can select an intem in the ap, SSIDs or stations lists.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/e18006be-ebb3-4759-b9e0-920a5e40e7d9" width=400>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/06c1f837-dd00-4760-b0e0-7f9d6acbd8d4" width=400>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/09a95229-9af2-4763-9aae-effef4a936f9" width=400>
+        <div align="center">
+         <sup><sub>Example: ecats SSID selected by indicating position 0 in the SSID list, then unselected by indicating the same number</sub></sup>
+        </div>
+</p>
 
 
 
