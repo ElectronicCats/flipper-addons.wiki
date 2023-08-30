@@ -15,6 +15,35 @@ ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth suppor
 
 WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 Marauder. Tailored WiFi packets are generated with the purpose of achieving distinct transmission objectives. 
 
+## Marauder menu explanation
+
+Marauder application has different options and menus that may be confusing, here you will find a brief description of each option in the Marauder application. Some options names explain the function itself.
+
+First let's get in the Marauder application, go to `Apps > GPIO > [ESP32] WiFi Marauder`, you can visualize these steps in the [Finding the Apps section](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields#finding-the-apps).
+
+### 1. View Log from
+With this option you can see the log of the attacks, configuration and more you have made using the Marauder app.
+
+### 2. Scan
+Does a scan of wireless access points and saves them to a list to be used in future operations.
+
+### 3. SSID
+Generate or remove SSIDs for beacon spam attacks.
+
+In this menu you will have three additional options, add rand, add name, remove.
+     * add rand: which stands for add random, generate random SSIDs and adds them to the SSID list.
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d70d2574-2134-430a-b2b5-caaf6e7fb670" width=400>
+<div align="center">
+<sup><sub>Example: Generates 4 random SSIDs</sub></sup>
+</div>
+</p>
+     * add name: generates an SSID with the name defined and adds it to the list.
+     * remove: remove the SSID in the defined index number from the list of SSIDs.
+
+
+
+
 * Beacon Spam List. The ESP32 has the ability to send WiFi packets that are meticulously designed. In an occurrence of a beacon spam list attack, the ESP32 transmits beacon frames for every SSID present in its compilation of SSIDs.
 
 * Beacon Spam Random. The ESP32 possesses the capacity to dispatch WiFi packets that have been intricately designed. In the context of a beacon spam random attack, beacons are rapidly disseminated to all nearby devices with the intention of overwhelming their lists of accessible networks by introducing invalid access points.
@@ -38,7 +67,7 @@ As other applications, the ESP32-S3 module is not the main MCU when using it wit
 
 Follow the next steps to perform firmware updates:
 
-1. Go to the [Web Updater](https://esp.huhn.me/).
+1. Go to the [ESPWEBTOOL](https://esp.huhn.me/).
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ed20b8b6-321a-4d0c-8ff8-6ee6ca2b147e" width=900>
@@ -52,10 +81,12 @@ Follow the next steps to perform firmware updates:
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/01a3a579-4aad-4cbe-b7d8-7e76d97bad2f" width=600>
 </p>
 
-> **Note: If the ESP32-S3 is not able to connect, perform the following combination of buttons while the board is attached and plugged: Press and hold GPIO button, then press Reset and release it, lastly, release the GPIO button.**
+4. Perform the following combination of buttons while the board is attached and plugged to enter bootloader mode: 
+   * Press and hold GPIO button.
+   * Press Reset and release it.
+   * Release the GPIO button.
 
-
-3. Use the following table to select the appropriate files and place them at the corresponding addresses.
+5. Use the following table to select the appropriate files and place them at the corresponding addresses.
 
 |            |  Flipper Zero Multi Board S3 | 
 | ---------- | -------------------------------- |
@@ -64,16 +95,16 @@ Follow the next steps to perform firmware updates:
 |Boot App|[0xE000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/boot_app0.bin)|
 |Firmware|[0X10000](https://github.com/justcallmekoko/ESP32Marauder/releases/latest)|
 
-> **Note:** You can find the table and files updated to the latest version on the original wiki repository here: [justcallmekoko/ESP32Marauder/wiki/update-firmware/](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware), use the files and addresses listed for the _Flipper Zero MultiBoard S3_.
+> **Note:** You can find the table and files updated to the latest version on the original wiki repository here: [justcallmekoko/ESP32Marauder/wiki/update-firmware/](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware), use the files and addresses listed for _Flipper Zero MultiBoard S3_.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/60689e78-99ff-41f2-aace-d2bd90d8582c" width=900>
 </p>
 
-4. Click on _PROGRAM_. A confirmation pop-up window will appear, click on _CONTINUE_.
+6. Click on _PROGRAM_. A confirmation pop-up window will appear, click on _CONTINUE_.
 
-5. The update will start immediately. **Do not disconnect the USB cable or detach the add-on from the flipper while updating**.
-6. Once the update has finalized, press the reset button.
+7. The update will start immediately. **Do not disconnect the USB cable or detach the add-on from the flipper while updating**.
+8. Once the update has finalized, press the reset button.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/c3d0632e-5765-44a0-a9a0-c17c51f61770" width=900>
