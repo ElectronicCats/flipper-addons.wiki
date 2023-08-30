@@ -11,6 +11,16 @@ ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth suppor
 ## Need a case for your Marauder Spoof Shield?
 [@Gino-Tonic](https://github.com/Gino-Tonic) has shared with us his 3D designed case ready to be printed. You can find and download the STL file in this repository [issue #2](https://github.com/ElectronicCats/flipper-shields/issues/2). Go and thank Gino!
 
+# How does Magspoof work?
+* Store all of your credit cards and mag stripes in one device.
+* Works on traditional mag stripe readers wirelessly (no NFC/RFID required).
+* Can disable Chip-and-PIN (code not included).
+* Supports all three magnetic stripe tracks, and even supports Track 1+2 simultaneously.
+* Simulates the swiping of a magnetic stripe card, either in one direction or in the opposite direction.
+* Magspoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
+
+For more information visit the Magspoof section here: [Flipper Add-On: Magspoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-MagSpoof)
+
 # What Marauder can do?
 
 WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 Marauder. Tailored WiFi packets are generated with the purpose of achieving distinct transmission objectives. 
@@ -103,23 +113,20 @@ Once a proper target list has been built, a probe request flood can be executed.
 
 * **rickroll**: broadcasts a lot of access points with sections of the well-known song. :trollface: 
 
+### 8. Evil Portal (Not working in the MarauderSpoof add-on)
+In case you are curious what this do, visit [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal)
 
+### 9. Beacon Spam
+List Beacon Spam is a method of beacon spam where beacon frames are constructed from a list of AP or SSIDs provided by the user then broadcasted to all stations in range. In this case, the MarauderSpoof will spam a list of AP using the names in ap list, SSID list or a random list.
 
-
-
-* Beacon Spam List. The ESP32 has the ability to send WiFi packets that are meticulously designed. In an occurrence of a beacon spam list attack, the ESP32 transmits beacon frames for every SSID present in its compilation of SSIDs.
-
-* Beacon Spam Random. The ESP32 possesses the capacity to dispatch WiFi packets that have been intricately designed. In the context of a beacon spam random attack, beacons are rapidly disseminated to all nearby devices with the intention of overwhelming their lists of accessible networks by introducing invalid access points.
-
-* Rick Roll Beacon. The ESP32 has the capability to send WiFi packets that are deliberately customized. In the context of a Rick Roll Beacon attack, meticulously crafted beacon frames are emitted with the intention of showcasing the lyrics of “Never Gonna Give You Up” by Rick Astley in the network listings of devices within the transmission's proximity.
+### 10. Sniff
+In this menu you will have eight additional options:
+* **beacon**:
 
 ## How does Marauder works?
 You can find a list of the workflow examples in the original Marauder repository to understand the process for carrying out various attacks and other admin actions. 
 
 * [justcallmekoko/ESP32Marauder/wiki/workflow-examples/](https://github.com/justcallmekoko/ESP32Marauder/wiki/workflow-examples)
-
-Also, you can see Marauder's capabilities here: 
-* [justcallmekoko/ESP32Marauder/wiki/wifi/](https://github.com/justcallmekoko/ESP32Marauder/wiki/wifi)
 
 It is important to keep the Marauder updated to the latest version to ensure the correct functionality.
 
@@ -175,12 +182,4 @@ Follow the next steps to perform firmware updates:
 
 Now you can unplug the USB cable and you are ready!
 
-# How does Magspoof work?
-* Store all of your credit cards and mag stripes in one device.
-* Works on traditional mag stripe readers wirelessly (no NFC/RFID required).
-* Can disable Chip-and-PIN (code not included).
-* Supports all three magnetic stripe tracks, and even supports Track 1+2 simultaneously.
-* Simulates the swiping of a magnetic stripe card, either in one direction or in the opposite direction.
-* Magspoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
 
-For more information visit the Magspoof section here: [Flipper Add-On: Magspoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-MagSpoof)
