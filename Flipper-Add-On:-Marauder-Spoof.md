@@ -31,16 +31,32 @@ Does a scan of wireless access points and saves them to a list to be used in fut
 Generate or remove SSIDs for beacon spam attacks.
 
 In this menu you will have three additional options, add rand, add name, remove.
-     * add rand: which stands for add random, generate random SSIDs and adds them to the SSID list.
+* **add rand**: which stands for add random, generate random SSIDs and adds them to the SSID list.
+
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d70d2574-2134-430a-b2b5-caaf6e7fb670" width=400>
-<div align="center">
-<sup><sub>Example: Generates 4 random SSIDs</sub></sup>
-</div>
+        <div align="center">
+         <sup><sub>Example: Generates 4 random SSIDs</sub></sup>
+        </div>
 </p>
-     * add name: generates an SSID with the name defined and adds it to the list.
-     * remove: remove the SSID in the defined index number from the list of SSIDs.
 
+* add name: generates an SSID with the name defined and adds it to the list.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ba159c15-3bb5-42e3-a419-2c977ec721d8" width=400>
+        <div align="center">
+         <sup><sub>Example: Generates an SSID named “ecats” and adds it to the list</sub></sup>
+        </div>
+</p>
+
+* remove: remove the SSID in the defined index number from the list of SSIDs.
+
+<p align="center">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/4fa87cf2-4891-44ab-84c7-e6d6e20904bc" width=400>
+        <div align="center">
+         <sup><sub>Example: Removes SSID at index 2 from the list of SSIDs</sub></sup>
+        </div>
+</p>
 
 
 
