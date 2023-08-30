@@ -40,7 +40,7 @@ In this menu you will have three additional options, add rand, add name, remove.
         </div>
 </p>
 
-* add name: generates an SSID with the name defined and adds it to the list.
+* **add name**: generates an SSID with the name defined and adds it to the list.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ba159c15-3bb5-42e3-a419-2c977ec721d8" width=400>
@@ -49,7 +49,10 @@ In this menu you will have three additional options, add rand, add name, remove.
         </div>
 </p>
 
-* remove: remove the SSID in the defined index number from the list of SSIDs.
+* **remove**: remove the SSID in the defined index number from the list of SSIDs.
+
+### List
+Get full list of access points scanned or SSIDs added with [ssid]().
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/4fa87cf2-4891-44ab-84c7-e6d6e20904bc" width=400>
