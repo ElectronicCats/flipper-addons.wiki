@@ -6,7 +6,7 @@ This add-on emerges from the fusion of our renowned Magspoof variant with the ES
 
 This add-on incorporates the renowned Magspoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct Magspoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
 
-ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth support. The Bluetooth Low Energy subsystem supports long range through Coded PHY and advertisement extension. It also supports higher transmission speed and data throughput, with 2 Mbps PHY. Both Wi-Fi and Bluetooth LE have superior RF performance that is maintained even at high temperatures.
+ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth support. The Bluetooth Low Energy subsystem supports long-range through Coded PHY and advertisement extension. It also supports higher transmission speed and data throughput, with 2 Mbps PHY. Both Wi-Fi and Bluetooth LE have superior RF performance that is maintained even at high temperatures.
 
 ## Need a case for your Marauder Spoof Shield?
 [@Gino-Tonic](https://github.com/Gino-Tonic) has shared with us his 3D designed case ready to be printed. You can find and download the STL file in this repository [issue #2](https://github.com/ElectronicCats/flipper-shields/issues/2). Go and thank Gino!
@@ -23,18 +23,18 @@ For more information visit the Magspoof section here: [Flipper Add-On: Magspoof]
 
 # What Marauder can do?
 
-WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 Marauder. Tailored WiFi packets are generated with the purpose of achieving distinct transmission objectives. 
+WiFi attacks encompass the deliberate broadcasting of WiFi data using the ESP32 Marauder. Tailored WiFi packets are generated to achieve distinct transmission objectives. 
 
 ## Marauder menu explanation
 
-Marauder application has different options and menus that may be confusing, here you will find a brief description of each option in the Marauder application. Some options names explain the function itself.
+Marauder application has different options and menus that may be confusing, here you will find a brief description of each option in the Marauder application. Some option names explain the function itself.
 
-First let's get in the Marauder application, go to `Apps > GPIO > [ESP32] WiFi Marauder`, you can visualize these steps in the [Finding the Apps section](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields#finding-the-apps).
+First let's get into the Marauder application, go to `Apps > GPIO > [ESP32] WiFi Marauder`, you can visualize these steps in the [Finding the Apps section](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields#finding-the-apps).
 
-> Note: to save the changes use the **save** button in the flipper keyboard!
+> Note: To save the changes use the **save** button on the flipper keyboard!
 
 ### 1. View Log from
-With this option you can see the log of the attacks, configuration and more you have made using the Marauder app.
+With this option, you can see the log of the attacks, configuration, and more you have made using the Marauder app.
 
 ### 2. Scan
 Does a scan of wireless access points and saves them to a list to be used in future operations.
@@ -42,7 +42,7 @@ Does a scan of wireless access points and saves them to a list to be used in fut
 ### 3. SSID
 Generate or remove SSIDs for beacon spam attacks. In this menu you will have three additional options:
 
-* **add rand**: which stands for add random, generate random SSIDs and adds them to the SSID list.
+* **add rand**: which stands for add random, generate random SSIDs, and add them to the SSID list.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d70d2574-2134-430a-b2b5-caaf6e7fb670" width=400>
@@ -70,9 +70,9 @@ Generate or remove SSIDs for beacon spam attacks. In this menu you will have thr
 </p>
 
 ### 4. List
-Get full list of access points scanned or SSIDs added with [ssid](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-Marauder-Spoof#3-ssid). Each access point, ssid or station listed is linked to a list number, this will allow us to select an item from a list for future attacks. In this menu you will have three additional options:
+Get the full list of access points scanned or SSIDs added with [ssid](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-Marauder-Spoof#3-ssid). Each access point, ssid or station listed is linked to a list number, this will allow us to select an item from a list for future attacks. In this menu you will have three additional options:
 
-* **ap**: list of access point.
+* **ap**: list of access points.
 * **ssid**: list of ssids added with ssid.
 
 <p align="center">
@@ -85,7 +85,7 @@ Get full list of access points scanned or SSIDs added with [ssid](https://github
 * **station**: list of stations.
 
 ### 5. Select
-Select or deselect access points and/or stations for targeted attacks. You must provide a comma separated list of indices of the desired access points and/or stations from [list](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#4-list). Same as list you can select an intem in the ap, SSIDs or stations lists.
+Select or deselect access points and/or stations for targeted attacks. You must provide a comma-separated list of indices of the desired access points and/or stations from [list](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#4-list). Same as list you can select an item in the ap, SSIDs or stations lists.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/e18006be-ebb3-4759-b9e0-920a5e40e7d9" width=400>
@@ -100,31 +100,32 @@ Select or deselect access points and/or stations for targeted attacks. You must 
 Clears the list of scanned access points or SSIDs from [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan), and [ssid](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#3-ssid). It is important to note if the list of access points is cleared, the list of stations will be cleared as well.
 
 ### 7. Attack 
-Transmit WiFi frames with specific target or broadcast.In this menu you will have three additional options:
+Transmit WiFi frames with specific targets or broadcasts. In this menu you will have three additional options:
 
-* **deauth**: in a deauthentication attack, a target access point is specified as the source address of each deauthentication frame sent. The destination address of these frames is set to broadcast. The intention is for all stations connected to the target access point to be removed from that network.
-Before executing deauth flood attack on the ESP32 Marauder, you must build a list of available access points and select which access points to target. See [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan) and [select](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#5-select) for more details on how to build a target list.
+* **deauth**: in a de-authentication attack, a target access point is specified as the source address of each de-authentication frame sent. The destination address of these frames is set to broadcast. The intention is for all stations connected to the target access point to be removed from that network.
+Before executing a deauth flood attack on the ESP32 Marauder, you must build a list of available access points and select which access points to target. See [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan) and [select](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#5-select) for more details on how to build a target list.
 
 Once a proper target list has been built, a deauth attack can be executed.
 
-* **probe**: it broadcasts a lot of probe requests with a selected AP or SSID. This can be used to confuse probe request sniffers. Before executing probe request flood attack on the ESP32 Marauder, you must build a list of available access points and select which access points to target. See [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan) and [select](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#5-select) for more details on how to build a target list.
+* **probe**: It broadcasts a lot of probe requests with a selected AP or SSID. This can be used to confuse probe request sniffers. Before executing a probe request flood attack on the ESP32 Marauder, you must build a list of available access points and select which access points to target. See [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof#2-scan) and [select](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#5-select) for more details on how to build a target list.
 
 Once a proper target list has been built, a probe request flood can be executed.
 
 * **rickroll**: broadcasts a lot of access points with sections of the well-known song. :trollface: 
 
-### 8. Evil Portal (Not working in the MarauderSpoof add-on)
-In case you are curious what this do, visit [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal)
+### 8. Evil Porta
+Not working for the MarauderSpoof add-on
+In case you are curious about what this does, visit [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal)
 
 ### 9. Beacon Spam
-List Beacon Spam is a method of beacon spam where beacon frames are constructed from a list of AP or SSIDs provided by the user then broadcasted to all stations in range. In this case, the MarauderSpoof will spam a list of AP using the names in ap list, SSID list or a random list.
+List Beacon Spam is a method of beacon spam where beacon frames are constructed from a list of AP or SSIDs provided by the user and then broadcasted to all stations in range. In this case, the MarauderSpoof will spam a list of AP using the names in ap list, SSID list, or a random list.
 
 ### 10. Sniff
 Marauder automatically cycles through channels to capture as much traffic as possible. In this menu you will have eight additional options:
 * **beacon**: Sniffs and displays information on beacon frames transmitted from access points. Beacon frames contain important information about access points. 
-* **deauth**: Sniff and display deauthentication frames on screen.
+* **deauth**: Sniff and display de-authentication frames on the screen.
 * **pmkid**: Sniffs and displays captured pmkid/eapol frames sent during WiFi authentication sessions. Unlike other sniffing functions, the raw frame data is displayed on screen
-* **probe**: Sniff and display captured WiFi traffic and harvest probe request sent from surrounding WiFi clients against any network.
+* **probe**: Sniff and display captured WiFi traffic and harvest probe requests sent from surrounding WiFi clients against any network.
 * **pwn**: Sniffs and displays information from beacon frames sent by the [Pwnagotchi](https://pwnagotchi.ai/). The Pwnagotchi sends beacon frames to advertise its presence to other Pwnagotchis. These packets contain information about the Pwnagotchi.
 * **raw**: Sniffs and displays information of transmitted frames with no format.
 * **bt**, **skim**: uses Bluetooth and is not supported by the Flipper Marauder app.
@@ -135,7 +136,7 @@ Shows changes in signal strength as long as the RSSI value changes by 5. Only ac
 ### 12. Channel
 Gets or sets the channel of the WiFi interface.
 * **get**: shows the current channel.
-* **set**: set the channel to the defined.
+* **set**: Set the channel to the defined.
 
 ### 13. LED
 Not working for Flipper Add-On Marauder Spoof.
@@ -150,10 +151,10 @@ Not working for Flipper Add-On Marauder Spoof.
 Soft reset of the ESP32
 
 ### 17. Help
-Shows full list of commands and their available arguments
+Shows the full list of commands and their available arguments
 
 ### 18. Scripts
-Write your own scripts to perform multiple Marauder functions and run them with a simple click.
+Write your scripts to perform multiple Marauder functions and run them with a simple click.
 
 ### 19. Save to flipper sdcard
 Allow to save the logs in the flipper SD card, recommended to activate both options.
@@ -161,9 +162,9 @@ Allow to save the logs in the flipper SD card, recommended to activate both opti
 ## Update the ESP32-S3 Marauder firmware.
 **It is important to keep the Marauder updated to the latest version to ensure the correct functionality.**
 
-As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications. 
+As in other applications, the ESP32-S3 module is not the main MCU when using it with a flipper. This means that the firmware updates should be done using the USB-C port on the add-on. These updates will assure a better performance and correct functionality of the Marauder applications. 
 
-> **Note**: all the process and tools are taken from the GitHub repository [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder).
+> **Note**: All the processes and tools are taken from the GitHub repository [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder).
 
 Follow the next steps to perform firmware updates:
 
@@ -175,14 +176,14 @@ Follow the next steps to perform firmware updates:
 
 2. Attach the Marauder Spoof add-on to the flipper. 
 
-3. Plug the USB cable to the USB-C port of the Add-on, click connect. A pop-up menu will appear, select the correct board and port.
+3. Plug the USB cable into the USB-C port of the Add-on, and click connect. A pop-up menu will appear, select the correct board and port.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/01a3a579-4aad-4cbe-b7d8-7e76d97bad2f" width=600>
 </p>
 
-4. Perform the following combination of buttons while the board is attached and plugged to enter bootloader mode: 
-   * Press and hold GPIO button.
+4. Perform the following combination of buttons while the board is attached and plugged in to enter bootloader mode: 
+   * Press and hold the GPIO button.
    * Press Reset and release it.
    * Release the GPIO button.
 
@@ -204,7 +205,7 @@ Follow the next steps to perform firmware updates:
 6. Click on _PROGRAM_. A confirmation pop-up window will appear, click on _CONTINUE_.
 
 7. The update will start immediately. **Do not disconnect the USB cable or detach the add-on from the flipper while updating**.
-8. Once the update has finalized, press the reset button.
+8. Once the update has been finalized, press the reset button.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/c3d0632e-5765-44a0-a9a0-c17c51f61770" width=900>
