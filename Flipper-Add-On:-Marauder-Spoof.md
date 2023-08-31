@@ -120,17 +120,47 @@ In case you are curious what this do, visit [evilportal](https://github.com/just
 List Beacon Spam is a method of beacon spam where beacon frames are constructed from a list of AP or SSIDs provided by the user then broadcasted to all stations in range. In this case, the MarauderSpoof will spam a list of AP using the names in ap list, SSID list or a random list.
 
 ### 10. Sniff
-In this menu you will have eight additional options:
-* **beacon**:
+Marauder automatically cycles through channels to capture as much traffic as possible. In this menu you will have eight additional options:
+* **beacon**: Sniffs and displays information on beacon frames transmitted from access points. Beacon frames contain important information about access points. 
+* **deauth**: Sniff and display deauthentication frames on screen.
+* **pmkid**: Sniffs and displays captured pmkid/eapol frames sent during WiFi authentication sessions. Unlike other sniffing functions, the raw frame data is displayed on screen
+* **probe**: Sniff and display captured WiFi traffic and harvest probe request sent from surrounding WiFi clients against any network.
+* **pwn**: Sniffs and displays information from beacon frames sent by the [Pwnagotchi](https://pwnagotchi.ai/). The Pwnagotchi sends beacon frames to advertise its presence to other Pwnagotchis. These packets contain information about the Pwnagotchi.
+* **raw**: Sniffs and displays information of transmitted frames with no format.
+* **bt**, **skim**: uses Bluetooth and is not supported by the Flipper Marauder app.
 
-## How does Marauder works?
-You can find a list of the workflow examples in the original Marauder repository to understand the process for carrying out various attacks and other admin actions. 
+### 11. Signal monitor
+Shows changes in signal strength as long as the RSSI value changes by 5. Only access points marked as "selected" will be tracked. While scanning, channels are hopped once every second.
 
-* [justcallmekoko/ESP32Marauder/wiki/workflow-examples/](https://github.com/justcallmekoko/ESP32Marauder/wiki/workflow-examples)
+### 12. Channel
+Gets or sets the channel of the WiFi interface.
+* **get**: shows the current channel.
+* **set**: set the channel to the defined.
 
-It is important to keep the Marauder updated to the latest version to ensure the correct functionality.
+### 13. LED
+Not working for Flipper Add-On Marauder Spoof.
+
+### 14. Settings
+Display and manage settings for the ESP32 Marauder firmware. For more information on the available settings, see [Marauder Settings](https://github.com/justcallmekoko/ESP32Marauder/wiki/marauder-settings).
+
+### 15. Update
+Not working for Flipper Add-On Marauder Spoof.
+
+### 16. Reboot
+Soft reset of the ESP32
+
+### 17. Help
+Shows full list of commands and their available arguments
+
+### 18. Scripts
+Write your own scripts to perform multiple Marauder functions and run them with a simple click.
+
+### 19. Save to flipper sdcard
+Allow to save the logs in the flipper SD card, recommended to activate both options.
 
 ## Update the ESP32-S3 Marauder firmware.
+**It is important to keep the Marauder updated to the latest version to ensure the correct functionality.**
+
 As other applications, the ESP32-S3 module is not the main MCU when using it with flipper. This means that the firmware updates should be done using the USB-C port on the add-on. This updates will assure a better performance and correct functionality of the Marauder applications. 
 
 > **Note**: all the process and tools are taken from the GitHub repository [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder).
