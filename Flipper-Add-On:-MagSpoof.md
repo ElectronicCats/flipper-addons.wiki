@@ -153,6 +153,10 @@ Once configured it, you can test it like a card.
 
 **Note 2:** By having it powered by USB you can connect an external power supply that allows you to directly use the power supply, and thus you could even have a greater wireless range with your Add-On MagSpoof.
 
+Connect your Add-On Magspoof to your Fliper and place in middle of the magnetic stripe reader to check that your card is emulating correctly, as shown in the following image:
+
 <p align="left">
 <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ac93324e-cef3-4cf7-ad86-0c2590b85a99" width=450>
 <p>
+
+**Note 3:** Remember that you do not need to slide the coil into the reader, if you place it in the middle of the reader the Add-On will simulate that it slides by generating magnetic fields.
