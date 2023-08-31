@@ -70,7 +70,7 @@ Making a comparison with the numbers on the front of the card, they are the same
 * Open a notepad/plain text application on your computer.
 
 <p align="center">
-<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/c9746b1c-9e23-4702-b08f-a67ae90986e6" width=800>
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/c9746b1c-9e23-4702-b08f-a67ae90986e6" width=600>
 <p>
 
 * Swipe your card through the card reader, so the magstripe will be read. A character chain will appear on the Notepad/plain text software. The characters correspond to the data read from tracks 1 and 2 on the card's magstripe. Keep an eye on them, you will need them in the following steps.
@@ -84,7 +84,7 @@ Quotation marks should be omitted, they only announce a character chain in the c
 
 
 <p align="center">
-  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/cbca534f-cf09-4db4-b1c5-05bbcf851e79" height="150" />
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/cbca534f-cf09-4db4-b1c5-05bbcf851e79" width="800" />
 </p>
 
 Track 2 is conformed with the rest of the characters obtained, starting from the semicolon to the question mark.
@@ -97,21 +97,22 @@ Track 2 is conformed with the rest of the characters obtained, starting from the
 Download the `TestMagstripe.mag` file from [Templates of Cards](https://github.com/zacharyweiss/magspoof_flipper/tree/main/assets) and substitute the read tracks.
 
 <p align="center">
-<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/6f139191-5b1c-4eb6-9e92-fdc6e370a546" width=650>
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/6f139191-5b1c-4eb6-9e92-fdc6e370a546" height=200>
 <p>
 
 ### 3. Add the tracks to the template file. 
 Replace the data in the template with the ones read in [step 1](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-MagSpoof/#1-obtain-your-magstripe-cards-tracks).
 
-<p align="left">
-<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/e4398d4b-52a9-4a10-87ae-d41b5a650014" width=450>
+<p align="center">
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/e4398d4b-52a9-4a10-87ae-d41b5a650014" height=200>
 <p>
 
 ### 4. Attach your Flipper Add-On Magspoof.
 
-<p align="left">
-<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ac93324e-cef3-4cf7-ad86-0c2590b85a99" width=450>
+<p align="center">
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/978be1a5-b47b-4192-8478-fddba10be59f" height=500>
 <p>
+
 
 ### 5. Open the Magspoof App.
 You can find the instructions to find the app in the [Finding the Apps sections](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields#finding-the-apps)
@@ -124,28 +125,46 @@ You can find the instructions to find the app in the [Finding the Apps sections]
 
 ### 6. Open the Saved Cards folder
 
-![Magspoof_menu](https://github.com/ElectronicCats/flipper-shields/assets/44976441/46fe4a56-4dc2-4b3d-ab9e-7589f1627b9a)
+<p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/46fe4a56-4dc2-4b3d-ab9e-7589f1627b9a" height="200" />
+</p>
 
 ### 7. Select the file that you created before.
 
-![SelectCard](https://github.com/ElectronicCats/flipper-shields/assets/44976441/ab575519-a11e-4f4c-910b-83b13c698be4)
+<p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ab575519-a11e-4f4c-910b-83b13c698be4" height="200" />
+</p>
+
 
 ### 8. Select the action. 
 * Emulate (WIP), to emulate the card, 
 * Delete to delete the file of your card, 
 * About to see the information on your file.
 
-![Emultae](https://github.com/ElectronicCats/flipper-shields/assets/44976441/a3f614e8-a069-4c17-b41b-34271d15315c)
+<p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/a3f614e8-a069-4c17-b41b-34271d15315c" height="200" />
+</p>
+
+
+
+Since our objective is to emulate our card, then we will directly **select the Emulate(WIP) option**.
 
 ### 9. Press config to set the emulation 
 
-![Track_Information](https://github.com/ElectronicCats/flipper-shields/assets/44976441/07249504-6ba6-4c65-ad29-69d7fa9c477f)
+<p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/07249504-6ba6-4c65-ad29-69d7fa9c477f" height="200" />
+</p>
+
 
 In the "Config" menu you can modify how the card will be emulated. Magspoof Add-On uses GPIO, so set GPIO in TX via.
 
 It can also modify the information that will be emulated. The most common is to emulate track 1 and track 2 of your card.
 
-![Basic_Configuration](https://github.com/ElectronicCats/flipper-shields/assets/44976441/0fc54440-300e-4bc9-8784-e9e5bb667c16)
+<p align="center">
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0fc54440-300e-4bc9-8784-e9e5bb667c16" height="200" />
+</p>
+
+
 
 It can also change the emulation speed or time. It is not recommended to set high or low values or the emulation will be performed incorrectly.
 
@@ -156,6 +175,6 @@ Go back and press emulate.
 
 > **Note 2:** Powering by USB you can connect an external power supply allows have a greater wireless range with your Add-On MagSpoof.
 
-<p align="left">
+<p align="center">
 <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ac93324e-cef3-4cf7-ad86-0c2590b85a99" width=450>
 <p>
