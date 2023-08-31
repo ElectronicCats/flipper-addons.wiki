@@ -148,5 +148,11 @@ You can also change the emulation speed or time, but it is recommended not to ra
 
 Once configured it, you can test it like a card.
 
-### 4. Check that your card is emulating.
+### 5. Check that your card is emulating.
+**Note 1:** Before proceeding you need to make sure you set your switch to the correct side, if you are using your Flipper without USB power you must set your switch to 3.3V, and if you have been using your Flipper powered by a USB cable you can set the switch to 5V.
 
+**Note 2:** By having it powered by USB you can connect an external power supply that allows you to directly use the power supply, and thus you could even have a greater wireless range with your Add-On MagSpoof.
+
+<p align="left">
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ac93324e-cef3-4cf7-ad86-0c2590b85a99" width=450>
+<p>
