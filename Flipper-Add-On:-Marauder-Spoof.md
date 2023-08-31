@@ -177,7 +177,7 @@ Here you will find a set of examples showing the capabilities of the Marauder Sp
         <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d6333f24-c4c1-43cc-8a04-b1848f326174" width=300>
 </p>
 
-### Beacom spam ap lis
+### Beacom spam ap list
 1. Scan the AP near to you using [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/_edit#2-scan) > ap
 
 <p align="center">
