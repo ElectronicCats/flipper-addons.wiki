@@ -57,7 +57,7 @@ Making a comparison with the numbers on the front of the card, they are the same
 </p>
 
 ## First steps with the Flipper Add-On Magspoof
-> **Note**: Magspoof is a flipper app that is not included in the official flipper firmware. In order to use the Flipper Add-On Magspoof Unleashed Firmware must be installed. If you do not have it yet, please follow the [First Steps With Electronic Cats Flipper Shields](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields).
+> **Note**: Magspoof is a flipper app that is not included in the official flipper firmware. To use the Flipper Add-On Magspoof Unleashed Firmware must be installed. If you do not have it yet, please follow the [First Steps With Electronic Cats Flipper Shields](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields).
 
 ### 1. Obtain your magstripe card's tracks.
 > **Note 1**: The following steps are performed with a magstripe reader.
@@ -133,7 +133,7 @@ You can find the instructions to find the app in the [Finding the Apps sections]
 ### 8. Select the action. 
 * Emulate (WIP), to emulate the card, 
 * Delete to delete the file of your card, 
-* About to see the information of your file.
+* About to see the information on your file.
 
 ![Emultae](https://github.com/ElectronicCats/flipper-shields/assets/44976441/a3f614e8-a069-4c17-b41b-34271d15315c)
 
@@ -141,15 +141,13 @@ You can find the instructions to find the app in the [Finding the Apps sections]
 
 ![Track_Information](https://github.com/ElectronicCats/flipper-shields/assets/44976441/07249504-6ba6-4c65-ad29-69d7fa9c477f)
 
-In "Config" you can modify how you will emulate your card, and you can configure the way of communication for your Add-On, but for our Add-On it must be kept in GPIO.
+In the "Config" menu you can modify how the card will be emulated. Magspoof Add-On uses GPIO, so set GPIO in TX via.
 
-You can also modify the information that will be emulated, but the most common is to emulate track 1 and track 2 of your card.
+It can also modify the information that will be emulated. The most common is to emulate track 1 and track 2 of your card.
 
 ![Basic_Configuration](https://github.com/ElectronicCats/flipper-shields/assets/44976441/0fc54440-300e-4bc9-8784-e9e5bb667c16)
 
-You can also change the emulation speed or time, but it is recommended not to raise or lower it so much because it could stop emulating the signal correctly.
-
-Once configured, you can test it like a card.
+It can also change the emulation speed or time. It is not recommended to set high or low values or the emulation will be performed incorrectly.
 
 ### 10. Emulate
 Go back and press emulate.
