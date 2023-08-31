@@ -113,7 +113,7 @@ Once a proper target list has been built, a probe request flood can be executed.
 
 * **rickroll**: broadcasts a lot of access points with sections of the well-known song. :trollface: 
 
-### 8. Evil Porta
+### 8. Evil Portal
 Not working for the MarauderSpoof add-on
 In case you are curious about what this does, visit [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal)
 
@@ -158,6 +158,50 @@ Write your scripts to perform multiple Marauder functions and run them with a si
 
 ### 19. Save to flipper sdcard
 Allow to save the logs in the flipper SD card, recommended to activate both options.
+
+## Marauder examples
+Here you will find a set of examples showing the capabilities of the Marauder Spoof, however, you can try using the different menus in the Marauder app to get more play out of Marauder.
+
+### Rickroll
+1. Go to [attack](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/_edit#7-attack) and select rickroll.
+
+<p align="center">
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/65b879ea-58f4-49de-bb53-ce5b12c4be40" width=400>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/6230879d-26a7-4854-aca5-49c78ec89a1a" width=400>
+</p>
+
+2. Open the WiFi settings on another device and you will find marauder-created networks named after parts of the song "Never gonna give you up".
+
+<p align="center">
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/c0ed76ca-a6b9-410a-bf3f-2412cae935e5" width=300>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d6333f24-c4c1-43cc-8a04-b1848f326174" width=300>
+</p>
+
+### Beacom spam ap lis
+1. Scan the AP near to you using [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/_edit#2-scan) > ap
+
+<p align="center">
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/9dfbf90b-9cd7-4e24-9b14-f272a68f77e8" width=400>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/7de09279-8d5f-492c-a3b9-fbbb53c7cdc4" width=400>
+</p>
+
+2. Go to [Beacon Spam](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/_edit#9-beacon-spam) > ap list
+
+<p align="center">
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/57b1b6a3-a3da-402c-aa4a-da3ee5bd82a9" width=400>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/133ba343-6cb7-4562-bf03-c91bab7eda3a" width=400>
+</p>
+
+3. Now there is a spam attack broadcasting new APs using the names of the APs saved in Step 1.
+
+<p align="center">
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/1e924fc3-df8d-4163-a27d-5e54d39d57a1" width=300>
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/607c922a-6fe6-4ccc-b15d-7ba1e9d27c7d" width=300>
+<div align="center">
+        <sup><sub>Several EC_HQ APs appeared after starting the spam attack</sub></sup>
+</div>
+</p>
+
 
 ## Update the ESP32-S3 Marauder firmware.
 **It is important to keep the Marauder updated to the latest version to ensure the correct functionality.**
