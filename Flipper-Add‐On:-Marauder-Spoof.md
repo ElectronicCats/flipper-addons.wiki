@@ -12,7 +12,7 @@ ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth suppor
 Find the Marauder Spoof schematics here: [MARAUDER_SPOOF](https://github.com/ElectronicCats/flipper-shields/tree/main/MARAUDER_SPOOF)
 
 ##  Marauder Spoof Shield Case
-Need a case for your Marauder Spoof shield? [@Gino-Tonic](https://github.com/Gino-Tonic) has shared with us his 3D-designed case ready to be printed. You can find and download the STL file in this repository [issue #2](https://github.com/ElectronicCats/flipper-shields/issues/2). Go and thank Gino!
+Need a case for your Marauder Spoof shield? [@Gino-Tonic](https://github.com/Gino-Tonic) has shared with us his 3D-designed case ready to be printed. You can find and download the STL file in the repository [issue #2](https://github.com/ElectronicCats/flipper-shields/issues/2) of the flipper-shield repo. Go and thank Gino!
 
 # How does Magspoof work?
 * Store all of your credit cards and mag stripes in one device.
@@ -117,7 +117,7 @@ Once a proper target list has been built, a probe request flood can be executed.
 * **rickroll**: broadcasts a lot of access points with sections of the well-known song. :trollface: 
 
 ### 8. Evil Portal
-Not working for the MarauderSpoof add-on
+Not working for the MarauderSpoof Add-On
 In case you are curious about what this does, visit [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal)
 
 ### 9. Beacon Spam
@@ -209,7 +209,7 @@ Here you will find a set of examples showing the capabilities of the Marauder Sp
 ## Update the ESP32-S3 Marauder firmware.
 **It is important to keep the Marauder updated to the latest version to ensure the correct functionality.**
 
-As in other applications, the ESP32-S3 module is not the main MCU when using it with a flipper. This means that the firmware updates should be done using the USB-C port on the add-on. These updates will assure a better performance and correct functionality of the Marauder applications. 
+As in other applications, the ESP32-S3 module is not the main MCU when using it with a flipper. This means that the firmware updates should be done using the USB-C port on the Add-On. These updates will assure a better performance and correct functionality of the Marauder applications. 
 
 > **Note**: All the processes and tools are taken from the GitHub repository [justcallmekoko/ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder).
 
@@ -221,7 +221,7 @@ Follow the next steps to perform firmware updates:
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ed20b8b6-321a-4d0c-8ff8-6ee6ca2b147e" width=900>
 </p>
 
-2. Attach the Marauder Spoof add-on to the flipper. 
+2. Attach the Marauder Spoof Add-On to the flipper. 
 
 3. Plug the USB cable into the USB-C port of the Add-on, and click connect. A pop-up menu will appear, select the correct board and port.
 
@@ -251,7 +251,7 @@ Follow the next steps to perform firmware updates:
 
 6. Click on _PROGRAM_. A confirmation pop-up window will appear, click on _CONTINUE_.
 
-7. The update will start immediately. **Do not disconnect the USB cable or detach the add-on from the flipper while updating**.
+7. The update will start immediately. **Do not disconnect the USB cable or detach the Add-On from the flipper while updating**.
 8. Once the update has been finalized, press the reset button.
 
 <p align="center">
