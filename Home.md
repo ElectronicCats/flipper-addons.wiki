@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-Magspoof">
-	<img src="https://user-images.githubusercontent.com/44976441/263823779-ae4eff6c-743c-44c2-b9fe-d8a746fea47f.png" width="35%">
+	<img src="https://user-images.githubusercontent.com/44976441/263823779-ae4eff6c-743c-44c2-b9fe-d8a746fea47f.png" width="40%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-magspoof/"> 
         <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
@@ -12,7 +12,7 @@
 
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-Marauder-Spoof">
-	<img src="https://user-images.githubusercontent.com/107638696/263121880-57f0e72d-e7b1-4538-8aaf-9c5c2a05b529.png" width="37%">
+	<img src="https://user-images.githubusercontent.com/107638696/263121880-57f0e72d-e7b1-4538-8aaf-9c5c2a05b529.png" width="42%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
         <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
@@ -22,7 +22,7 @@
 
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-SubGiga">
-	<img src="https://user-images.githubusercontent.com/107638696/263122210-5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6.png" width="38%">
+	<img src="https://user-images.githubusercontent.com/107638696/263122210-5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6.png" width="43%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-subghz/"> 
         <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
