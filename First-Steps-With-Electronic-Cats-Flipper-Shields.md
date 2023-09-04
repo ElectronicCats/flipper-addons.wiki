@@ -83,7 +83,7 @@ Now you can continue.
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/31fd8f3d-49da-45a9-bac0-221ce1baf9bc" width=600>
 </p>
 
-7. Wait for the installatio to end.
+7. Wait for the installation to end.
 8. You are done! 
 
 <p align="center">
