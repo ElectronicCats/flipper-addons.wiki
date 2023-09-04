@@ -2,9 +2,9 @@
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/57f0e72d-e7b1-4538-8aaf-9c5c2a05b529" width=600>
 </p>
 
-This Add-On emerges from the fusion of our renowned Magspoof variant with the ESP32-S3 module, seamlessly infused with the Marauder. A suite of WiFi/Bluetooth offensive and defensive tools, all meticulously tailored for the ESP32 platform.
+This Add-On emerges from the fusion of our renowned MagSpoof variant with the ESP32-S3 module, seamlessly infused with the Marauder. A suite of WiFi/Bluetooth offensive and defensive tools, all meticulously tailored for the ESP32 platform.
 
-This Add-On incorporates the renowned Magspoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct Magspoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
+This Add-On incorporates the renowned MagSpoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct MagSpoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
 
 ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth support. The Bluetooth Low Energy subsystem supports long-range through Coded PHY and advertisement extension. It also supports higher transmission speed and data throughput, with 2 Mbps PHY. Both Wi-Fi and Bluetooth LE have superior RF performance that is maintained even at high temperatures.
 
@@ -14,15 +14,15 @@ Find the Marauder Spoof schematics here: [MARAUDER_SPOOF](https://github.com/Ele
 ##  Marauder Spoof Shield Case
 Need a case for your Marauder Spoof shield? [@Gino-Tonic](https://github.com/Gino-Tonic) has shared with us his 3D-designed case ready to be printed. You can find and download the STL file in the repository [issue #2](https://github.com/ElectronicCats/flipper-shields/issues/2) of the flipper-shield repo. Go and thank Gino!
 
-# How does Magspoof work?
+# How does MagSpoof work?
 * Store all of your credit cards and mag stripes in one device.
 * Works on traditional mag stripe readers wirelessly (no NFC/RFID required).
 * Can disable Chip-and-PIN (code not included).
 * Supports all three magnetic stripe tracks, and even supports Track 1+2 simultaneously.
 * Simulates the swiping of a magnetic stripe card, either in one direction or in the opposite direction.
-* Magspoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
+* MagSpoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
 
-For more information visit the Magspoof section here: [Flipper Add-On: Magspoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-MagSpoof)
+For more information visit the MagSpoof section here: [Flipper Add-On: MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-MagSpoof)
 
 # What Marauder can do?
 
