@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/" width="30%" style="border: 1px solid red;"> 
+<a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/" width="30%"> 
   Marauder_Spoof
 </a>
 <a href="https://electroniccats.com/store/flipper-add-on-subghz/" width="30%"> 
