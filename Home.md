@@ -6,13 +6,13 @@
 
 <p align="center">
 <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/" width="30%"> 
-  <p>Marauder_Spoof</p>
+  Marauder_Spoof
 </a>
 <a href="https://electroniccats.com/store/flipper-add-on-subghz/" width="30%"> 
-  <p>SubGhz</p>
+  SubGhz
 </a>
 <a href="https://electroniccats.com/store/flipper-add-on-magspoof/" width="30%"> 
-  <p>Magspoof</p>
+  Magspoof
 </a>
 </p>
 
