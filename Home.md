@@ -10,9 +10,11 @@
   Magspoof
 </p>
 
+<p align="center">
 <span style="display:block; text-align:center;">Marauder_Spoof</span>
 <span style="display:block; text-align:center;">SubGhz</span>
 <span style="display:block; text-align:center;">Magspoof</span>
+</p>
 
 <p align="center">
 <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
