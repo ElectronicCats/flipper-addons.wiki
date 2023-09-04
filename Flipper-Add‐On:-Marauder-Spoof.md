@@ -2,9 +2,9 @@
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/57f0e72d-e7b1-4538-8aaf-9c5c2a05b529" width=600>
 </p>
 
-This add-on emerges from the fusion of our renowned Magspoof variant with the ESP32-S3 module, seamlessly infused with the Marauder. A suite of WiFi/Bluetooth offensive and defensive tools, all meticulously tailored for the ESP32 platform.
+This Add-On emerges from the fusion of our renowned Magspoof variant with the ESP32-S3 module, seamlessly infused with the Marauder. A suite of WiFi/Bluetooth offensive and defensive tools, all meticulously tailored for the ESP32 platform.
 
-This add-on incorporates the renowned Magspoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct Magspoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
+This Add-On incorporates the renowned Magspoof functionality into the Flipper system. Leveraging identical components and enhancements that define our distinct Magspoof iterations, these elements have been expertly adapted to seamlessly integrate with the Flipper platform.
 
 ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth support. The Bluetooth Low Energy subsystem supports long-range through Coded PHY and advertisement extension. It also supports higher transmission speed and data throughput, with 2 Mbps PHY. Both Wi-Fi and Bluetooth LE have superior RF performance that is maintained even at high temperatures.
 
@@ -223,7 +223,7 @@ Follow the next steps to perform firmware updates:
 
 2. Attach the Marauder Spoof Add-On to the flipper. 
 
-3. Plug the USB cable into the USB-C port of the Add-on, and click connect. A pop-up menu will appear, select the correct board and port.
+3. Plug the USB cable into the USB-C port of the Add-On, and click connect. A pop-up menu will appear, select the correct board and port.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/01a3a579-4aad-4cbe-b7d8-7e76d97bad2f" width=600>
