@@ -7,6 +7,7 @@
 <p align="center">
 <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
   <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
+  Marauder_Spoof
 </a>
 <a href="https://electroniccats.com/store/flipper-add-on-subghz/"> 
   <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
