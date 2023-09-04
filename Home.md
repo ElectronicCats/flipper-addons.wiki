@@ -10,7 +10,7 @@
   Magspoof
 </p>
 
-<p align="center">
+<p align="center" width="100%">
 <span style="display:block; text-align:center;">Marauder_Spoof</span>
 <span style="display:block; text-align:center;">SubGhz</span>
 <span style="display:block; text-align:center;">Magspoof</span>
