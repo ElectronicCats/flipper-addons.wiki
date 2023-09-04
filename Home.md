@@ -5,13 +5,13 @@
 </p>
 
 <p align="center">
-<a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/" width="30%" align="center">
+<a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/" align="center">
   Marauder_Spoof
 </a>
-<a href="https://electroniccats.com/store/flipper-add-on-subghz/" width="30%" align="center">
+<a href="https://electroniccats.com/store/flipper-add-on-subghz/" align="center">
   SubGhz
 </a>
-<a href="https://electroniccats.com/store/flipper-add-on-magspoof/" width="30%" align="center">
+<a href="https://electroniccats.com/store/flipper-add-on-magspoof/" align="center">
   Magspoof
 </a>
 </p>
