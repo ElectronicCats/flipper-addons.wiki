@@ -30,6 +30,10 @@
 <br> SubGiga LoRa Add-On
 </p>
 
+
+***
+
+
 Our collection of add-ons for Flipper, electronic boards that add extra functions to the most famous hacking board.
 What you will find:
 
