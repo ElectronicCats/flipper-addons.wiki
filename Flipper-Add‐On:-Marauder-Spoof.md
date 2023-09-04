@@ -88,7 +88,7 @@ Get the full list of access points scanned or SSIDs added with [ssid](https://gi
 * **station**: list of stations.
 
 ### 5. Select
-Select or deselect access points and/or stations for targeted attacks. You must provide a comma-separated list of indices of the desired access points and/or stations from [list](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#4-list). Same as list you can select an item in the ap, SSIDs or stations lists.
+Select or deselect access points and/or stations for targeted attacks. You must provide a comma-separated list of indices of the desired access points and/or stations from [list](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/#4-list). Same as list you can select an item in the AP, SSIDs or stations lists.
 
 <p align="center">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/e18006be-ebb3-4759-b9e0-920a5e40e7d9" width=400>
@@ -118,16 +118,16 @@ Once a proper target list has been built, a probe request flood can be executed.
 
 ### 8. Evil Portal
 Not working for the MarauderSpoof Add-On
-In case you are curious about what this does, visit [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal)
+In case you are curious about what this does, visit [evilportal](https://github.com/justcallmekoko/ESP32Marauder/wiki/evilportal).
 
 ### 9. Beacon Spam
-List Beacon Spam is a method of beacon spam where beacon frames are constructed from a list of AP or SSIDs provided by the user and then broadcasted to all stations in range. In this case, the MarauderSpoof will spam a list of AP using the names in ap list, SSID list, or a random list.
+List Beacon Spam is a method of beacon spam where beacon frames are constructed from a list of AP or SSIDs provided by the user and then broadcasted to all stations in range. In this case, the MarauderSpoof will spam a list of AP using the names in AP list, SSID list, or a random list.
 
 ### 10. Sniff
 Marauder automatically cycles through channels to capture as much traffic as possible. In this menu you will have eight additional options:
 * **beacon**: Sniffs and displays information on beacon frames transmitted from access points. Beacon frames contain important information about access points. 
 * **deauth**: Sniff and display de-authentication frames on the screen.
-* **pmkid**: Sniffs and displays captured pmkid/eapol frames sent during WiFi authentication sessions. Unlike other sniffing functions, the raw frame data is displayed on screen
+* **pmkid**: Sniffs and displays captured pmkid/eapol frames sent during WiFi authentication sessions. Unlike other sniffing functions, the raw frame data is displayed on screen.
 * **probe**: Sniff and display captured WiFi traffic and harvest probe requests sent from surrounding WiFi clients against any network.
 * **pwn**: Sniffs and displays information from beacon frames sent by the [Pwnagotchi](https://pwnagotchi.ai/). The Pwnagotchi sends beacon frames to advertise its presence to other Pwnagotchis. These packets contain information about the Pwnagotchi.
 * **raw**: Sniffs and displays information of transmitted frames with no format.
@@ -151,10 +151,10 @@ Display and manage settings for the ESP32 Marauder firmware. For more informatio
 Not working for Flipper Add-On Marauder Spoof.
 
 ### 16. Reboot
-Soft reset of the ESP32
+Soft reset of the ESP32.
 
 ### 17. Help
-Shows the full list of commands and their available arguments
+Shows the full list of commands and their available arguments.
 
 ### 18. Scripts
 Write your scripts to perform multiple Marauder functions and run them with a simple click.
@@ -180,7 +180,7 @@ Here you will find a set of examples showing the capabilities of the Marauder Sp
         <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/d6333f24-c4c1-43cc-8a04-b1848f326174" width=300>
 </p>
 
-### Beacom spam ap list
+### Beacom spam AP list
 1. Scan the AP near to you using [Scan](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-Marauder-Spoof/_edit#2-scan) > ap
 
 <p align="center">
