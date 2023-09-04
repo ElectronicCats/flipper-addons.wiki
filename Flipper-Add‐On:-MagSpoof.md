@@ -64,7 +64,7 @@ Making a comparison with the numbers on the front of the card, they are the same
 
 > **Note 2**: The card reader is not included with the purchase of the MagSpoof.
 
-> **Note 2**: Is recommended to set the keyboard language/layout to English, to obtain the chain of characters with the proper format.
+> **Note 3**: Is recommended to set the keyboard language/layout to English, to obtain the chain of characters with the proper format.
 
 * Connect the card reader with a USB cable to the computer.
 * Open a notepad/plain text application on your computer.
