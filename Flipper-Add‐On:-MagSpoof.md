@@ -2,9 +2,9 @@
 <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ae4eff6c-743c-44c2-b9fe-d8a746fea47f" width=600>
 <p>
 
-This add-on gives the Flipper the functionality of the famous Magspoof. We use the same components and improvements from our [Magspoof](https://github.com/ElectronicCats/magspoof) versions, now adapted to the Flipper.
+This Add-On gives the Flipper the functionality of the famous MagSpoof. We use the same components and improvements from our [MagSpoof](https://github.com/ElectronicCats/magspoof) versions, now adapted to the Flipper.
 
-Flipper Magspoof is a device that can spoof/emulate any magnetic stripe. It can work “wirelessly”, even on standard magstripe readers, by generating a strong electromagnetic field that emulates a traditional magnetic stripe card.
+Flipper MagSpoof is a device that can spoof/emulate any magnetic stripe. It can work “wirelessly”, even on standard magstripe readers, by generating a strong electromagnetic field that emulates a traditional magnetic stripe card.
 
 ### ⚠️ Disclaimer ⚠️
 MagSpoof is a wireless penetration testing tool intended solely for use in authorized security audits, where such usage is permitted by applicable laws and regulations. Before utilizing this tool, it is crucial to ensure compliance with all relevant legal requirements and obtain appropriate permissions from the relevant authorities.
@@ -15,7 +15,7 @@ MagSpoof is a wireless penetration testing tool intended solely for use in autho
 * Can disable Chip-and-PIN (code not included).
 * Supports all three magnetic stripe tracks, and even supports Track 1+2 simultaneously.
 * Simulates the swiping of a magnetic stripe card, either in one direction or in the opposite direction.
-* Magspoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
+* MagSpoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
 
 ## TC4424 and MagSpoof Flipper Add-On 
 
@@ -56,8 +56,8 @@ Making a comparison with the numbers on the front of the card, they are the same
         </div>
 </p>
 
-## First steps with the Flipper Add-On Magspoof
-> **Note**: Magspoof is a flipper app that is not included in the official flipper firmware. To use the Flipper Add-On Magspoof Unleashed Firmware must be installed. If you do not have it yet, please follow the [First Steps With Electronic Cats Flipper Shields](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields).
+## First steps with the Flipper Add-On MagSpoof
+> **Note**: MagSpoof is a flipper app that is not included in the official flipper firmware. To use the Flipper Add-On MagSpoof Unleashed Firmware must be installed. If you do not have it yet, please follow the [First Steps With Electronic Cats Flipper Shields](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields).
 
 ### 1. Obtain your magstripe card's tracks.
 > **Note 1**: The following steps are performed with a magstripe reader.
@@ -80,7 +80,7 @@ Making a comparison with the numbers on the front of the card, they are the same
   <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/34df4c1c-1b03-48eb-bcfa-478630b97e4c" height="200" />
 </p>
 
-Quotation marks should be omitted, they only announce a character chain in the code. The chain begins with **%B**, just like in the [Magspoof example](https://github.com/ElectronicCats/magspoof/blob/a9457bbbdf1e3cf4e19fc1b14b7273bb323105f3/V4/Fw/magspoofV4/magspoofV4.ino#L42). Then we have alphanumeric and some special characters; the characters read before the semicolon indicates Track 1.
+Quotation marks should be omitted, they only announce a character chain in the code. The chain begins with **%B**, just like in the [MagSpoof example](https://github.com/ElectronicCats/magspoof/blob/a9457bbbdf1e3cf4e19fc1b14b7273bb323105f3/V4/Fw/magspoofV4/magspoofV4.ino#L42). Then we have alphanumeric and some special characters; the characters read before the semicolon indicates Track 1.
 
 
 <p align="center">
@@ -107,14 +107,14 @@ Replace the data in the template with the ones read in [step 1](https://github.c
 <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/e4398d4b-52a9-4a10-87ae-d41b5a650014" height=200>
 <p>
 
-### 4. Attach your Flipper Add-On Magspoof.
+### 4. Attach your Flipper Add-On MagSpoof.
 
 <p align="center">
 <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/978be1a5-b47b-4192-8478-fddba10be59f" height=500>
 <p>
 
 
-### 5. Open the Magspoof App.
+### 5. Open the MagSpoof App.
 You can find the instructions to find the app in the [Finding the Apps sections](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields#finding-the-apps)
 
 <p align="center">
@@ -156,7 +156,7 @@ Since our objective is to emulate our card, then we will directly **select the E
 </p>
 
 
-In the "Config" menu you can modify how the card will be emulated. Magspoof Add-On uses GPIO, so set GPIO in TX via.
+In the "Config" menu you can modify how the card will be emulated. MagSpoof Add-On uses GPIO, so set GPIO in TX via.
 
 It can also modify the information that will be emulated. The most common is to emulate track 1 and track 2 of your card.
 
