@@ -15,11 +15,15 @@
   <img width="30%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
 </a>
 </p>
+
 Our collection of add-ons for Flipper, electronic boards that add extra functions to the most famous hacking board.
 What you will find:
-* Marauder Magspoof
-* Magspoof
-* SubGiga LoRa
+
+* [Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-Marauder-Spoof)
+* [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-Magspoof)
+* [SubGiga LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-SubGiga)
+
 Coming soon:
+
 * UWB
 * CanBus
