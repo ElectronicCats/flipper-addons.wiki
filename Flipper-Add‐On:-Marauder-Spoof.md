@@ -11,6 +11,11 @@ ESP32-S3 supports a 2.4 GHz Wi-Fi (802.11 b/g/n) with 40 MHz of bandwidth suppor
 # Schematics
 Find the Marauder Spoof schematics here: [MARAUDER_SPOOF](https://github.com/ElectronicCats/flipper-shields/tree/main/MARAUDER_SPOOF)
 
+## Buttons on Marauder Spoof Add-On
+The buttons on the Add-On are only useful to reset the ESP32 module and enter the bootloader mode. Resetting the board is possible using the option Reboot in the Marauder menu. 
+
+Bootloader mode is used to update the ESP32-S3 firmware here: [Update the ESP32-S3 Marauder Firmware](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On%3A-Marauder-Spoof/#update-the-esp32-s3-marauder-firmware)
+
 ##  Marauder Spoof Shield Case
 Need a case for your Marauder Spoof shield? [@Gino-Tonic](https://github.com/Gino-Tonic) has shared with us his 3D-designed case ready to be printed. You can find and download the STL file [HERE](https://github.com/ElectronicCats/flipper-shields/issues/2). Go and thank Gino!
 
