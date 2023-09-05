@@ -1,6 +1,6 @@
-Here you will find the installation guide to make the add-ons work and more information about the Flipper add-ons!
+Here you will find the installation guide to make the Add-Ons work and more information about the Flipper Add-Ons!
 
-# Flipper GPIO pins and Add-ons
+# Flipper GPIO pins and Add-Ons
 
 Flipper's GPIO pins (General Purpose Input/Output) are a way to control external devices. These pins can be used to control the on/off state of devices, read data from devices, or send data to devices.
 
@@ -116,3 +116,4 @@ Now you can continue.
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/5be50d4a-6de3-4488-b624-fa09511f2f53" width=400>
 <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/798302a8-f11d-4884-bd0e-3359bc40f92b" width=400>
 </p>
+
