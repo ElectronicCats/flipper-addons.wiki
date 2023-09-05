@@ -92,10 +92,10 @@ Track 2 is conformed with the rest of the characters obtained, starting from the
 
 ### 2. Download the template file. 
 Download the `TestMagstripe.mag` file from [Templates of Cards](https://github.com/zacharyweiss/magspoof_flipper/tree/main/assets) and substitute the read tracks.
-
 <p align="center">
-<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/6f139191-5b1c-4eb6-9e92-fdc6e370a546" height=200>
+<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/45d7096b-50bb-4529-87a1-64a0aeb1f316" height=200>
 <p>
+
 
 ### 3. Add the tracks to the template file. 
 Replace the data in the template with the ones read in [step 1](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On%3A-MagSpoof/#1-obtain-your-magstripe-cards-tracks).
@@ -103,6 +103,7 @@ Replace the data in the template with the ones read in [step 1](https://github.c
 <p align="center">
 <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/e4398d4b-52a9-4a10-87ae-d41b5a650014" height=200>
 <p>
+
 
 ### 4. Attach your Flipper Add-On MagSpoof.
 
@@ -166,7 +167,7 @@ It can also modify the information that will be emulated. The most common is to 
 It can also change the emulation speed or time. It is not recommended to set high or low values or the emulation will be performed incorrectly.
 
 ### 10. Emulate
-Go back and press emulate.
+Go back and press send.
 
 > **Note 1:** If you are using your Flipper without USB power you must set your switch to 3.3V, otherwise shift the switch to 5V.
 
