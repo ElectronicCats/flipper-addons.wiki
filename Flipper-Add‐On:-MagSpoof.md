@@ -60,11 +60,9 @@ Making a comparison with the numbers on the front of the card, they are the same
 > **Note**: MagSpoof is a flipper app that is not included in the official flipper firmware. To use the Flipper Add-On MagSpoof Unleashed Firmware must be installed. If you do not have it yet, please follow the [First Steps With Electronic Cats Flipper Shields](https://github.com/ElectronicCats/flipper-shields/wiki/First-Steps-With-Electronic-Cats-Flipper-Shields).
 
 ### 1. Obtain your magstripe card's tracks.
-> **Note 1**: The following steps are performed with a magstripe reader.
+> **Note 1**: The following steps are performed with a magstripe reader. The card reader is not included with the purchase of the MagSpoof.
 
-> **Note 2**: The card reader is not included with the purchase of the MagSpoof.
-
-> **Note 3**: Is recommended to set the keyboard language/layout to English, to obtain the chain of characters with the proper format.
+> **Note 2**: Is recommended to set the keyboard language/layout to English, to obtain the chain of characters with the proper format.
 
 * Connect the card reader with a USB cable to the computer.
 * Open a notepad/plain text application on your computer.
