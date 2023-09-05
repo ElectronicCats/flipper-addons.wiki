@@ -81,13 +81,13 @@ Making a comparison with the numbers on the front of the card, they are the same
 Quotation marks should be omitted, they only announce a character chain in the code. The chain begins with **%B**, just like in the [MagSpoof example](https://github.com/ElectronicCats/magspoof/blob/a9457bbbdf1e3cf4e19fc1b14b7273bb323105f3/V4/Fw/magspoofV4/magspoofV4.ino#L42). Then we have alphanumeric and some special characters; the characters read before the semicolon indicates Track 1.
 
 <p align="center">
-  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/17bf48fd-cb64-47ba-af4d-69cc0cbaab18" height="200" />
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/17bf48fd-cb64-47ba-af4d-69cc0cbaab18" height="190" />
 </p>
 
 Track 2 is conformed with the rest of the characters obtained, starting from the semicolon to the question mark.
 
 <p align="center">
-  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/4669f742-b943-4a6b-b661-569d626cc67b" height="200" />
+  <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/4669f742-b943-4a6b-b661-569d626cc67b" height="190" />
 </p>
 
 ### 2. Download the template file. 
