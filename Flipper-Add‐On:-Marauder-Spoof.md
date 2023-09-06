@@ -178,7 +178,7 @@ Here you will find a set of examples showing the capabilities of the Marauder Sp
         <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/6230879d-26a7-4854-aca5-49c78ec89a1a" width=400>
 </p>
 
-2. Open the WiFi settings on another device and you'll find networks created by Maruder named after snippets of lyrics from the song [Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
+2. Open the WiFi settings on another device and you'll find networks created by Maruader named after snippets of lyrics from the song [Never Gonna Give You Up](https://www.youtube.com/watch?v=dQw4w9WgXcQ).
 
 <p align="center">
         <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/c0ed76ca-a6b9-410a-bf3f-2412cae935e5" width=300>
