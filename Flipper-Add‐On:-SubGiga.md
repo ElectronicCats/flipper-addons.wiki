@@ -24,14 +24,13 @@ This Semtech device is a Long Range, Low Power, sub-GHz half-duplex RF Transceiv
 Designed for long battery life with just 4.2 mA of active receive current consumption. It is able to transmit up to +22 dBm thanks to its integrated power amplifiers.
 The continuous frequency coverage from 150 MHz to 960 MHz allows the support of all major sub-GHz ISM bands around the world.
 
-This device is designed to comply with the physical layer requirements of the LoraWAN specification released by the LoRa Alliance.
+This device is designed to comply with the physical layer requirements of the LoraWAN specification released by the [LoRa Alliance](https://lora-alliance.org/).
 
 You can read more about all its features on its [datasheet.](https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/2R000000Un7F/yT.fKdAr9ZAo3cJLc4F2cBdUsMftpT2vsOICP7NmvMo)
 
 ## Schematics
 
-Find the schematics here → https://github.com/ElectronicCats/flipper-shields/tree/main/FLIPPER_Subg
-
+Find the schematics here →[FLIPPER_Subg](https://github.com/ElectronicCats/flipper-shields/tree/main/FLIPPER_Subg)
 ## Connecting your Add-On to Flipper
 
 <a>
