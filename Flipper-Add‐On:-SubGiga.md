@@ -112,16 +112,19 @@ In the menu above, we set the frequency to the known one. Then, going back to th
 <a>
  <p align="center">
   <img src="https://github.com/ElectronicCats/flipper-shields/assets/122187221/fafa6b73-82c2-44f7-bf4c-958accbc156c" height="200" />
+ <div align ="center">
+ <sup><sub> A little distance from the sensor</sub></sup>
  </p>
 </a>
 
-                                        A little distance from the sensor
-
+                                       
 <a>
  <p align="center">
   <img src="https://github.com/ElectronicCats/flipper-shields/assets/122187221/92a6f1ea-7f10-49b5-8445-48562951d199" height="200" />
+  <div align ="center">
+  <sup><sub> Near the sensor </sub></sup>
  </p>
 </a>
 
-                                                  Near the sensor
+                                                  
 
