@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-SubGiga">
+<a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-SubGiga">
 	<img src="https://user-images.githubusercontent.com/107638696/263122210-5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6.png" width="43%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-subghz/"> 
