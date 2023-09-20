@@ -38,8 +38,8 @@ Our collection of add-ons for Flipper, electronic boards that add extra function
 What you will find:
 
 * [Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-Marauder-Spoof)
-* [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-Magspoof)
-* [SubGiga LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-SubGiga)
+* [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-MagSpoof)
+* [SubGiga LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-SubGiga)
 
 Coming soon:
 
