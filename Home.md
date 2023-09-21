@@ -27,7 +27,7 @@
         <a href="https://electroniccats.com/store/flipper-add-on-subghz/"> 
         <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
         </a>
-<br> SubGiga LoRa Add-On
+<br> SubGhz LoRa Add-On
 </p>
 
 
@@ -39,7 +39,7 @@ What you will find:
 
 * [Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-Marauder-Spoof)
 * [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-MagSpoof)
-* [SubGiga LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-SubGiga)
+* [SubGhz LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-SubGiga)
 
 Coming soon:
 
