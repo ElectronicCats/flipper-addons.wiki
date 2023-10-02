@@ -27,7 +27,7 @@ Need a case for your Marauder Spoof shield? [@Gino-Tonic](https://github.com/Gin
 * Simulates the swiping of a magnetic stripe card, either in one direction or in the opposite direction.
 * MagSpoof can be used as a traditional credit card and simply store all of your credit cards (and with modification, can technically disable chip requirements) in various impressive and exciting form factors, or can be used for security research in any area that would traditionally require a mag stripe, such as readers for credit cards, drivers licenses, hotel room keys, automated parking lot tickets, etc.
 
-For more information visit the MagSpoof section here: [Flipper Add-On: MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add-On:-MagSpoof)
+For more information visit the MagSpoof section here: [Flipper Add-On: MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-MagSpoof)
 
 # What Marauder can do?
 
