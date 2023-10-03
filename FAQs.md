@@ -1,0 +1,2 @@
+# My applications are not working properly.
+At the moment we have found there is some issue with the compatibility of the Unleashed firmware version 063 and or Flipper Add-Ons. We highly recommend using the version 062.
