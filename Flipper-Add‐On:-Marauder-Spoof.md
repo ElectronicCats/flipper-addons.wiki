@@ -250,7 +250,7 @@ Follow the next steps to perform firmware updates:
 
 ### Special Firmware mod file for Electronic Cats Flipper Add-On: Marauder Spoof
 > [!IMPORTANT]
-> If you want to make the function Save on flipper's SD card option, you may want to use this `.bin` [firmware file](https://github.com/ElectronicCats/ESP32Marauder/releases) and interchange it for the firmware file of the above table.
+> If you want to make the function Save on flipper's SD card option, you may want to use this `.bin` [firmware file](https://github.com/ElectronicCats/ESP32Marauder/blob/master/esp32_marauder/esp32_marauder.ino.esp32s3.bin) and interchange it for the firmware file of the above table.
 
 > **Note:** You can find the table and files updated to the latest version on the original wiki repository here: [justcallmekoko/ESP32Marauder/wiki/update-firmware/](https://github.com/justcallmekoko/ESP32Marauder/wiki/update-firmware), use the files and addresses listed for _Flipper Zero MultiBoard S3_.
 
