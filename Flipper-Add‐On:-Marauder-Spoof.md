@@ -246,7 +246,7 @@ Follow the next steps to perform firmware updates:
 |Bootloader|[0x0](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/esp32_marauder.ino.bootloader.bin)|
 |Partitions|[0x8000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/esp32_marauder.ino.partitions.bin)|
 |Boot App|[0xE000](https://github.com/justcallmekoko/ESP32Marauder/raw/master/FlashFiles/FlipperZeroMultiBoardS3/boot_app0.bin)|
-|Firmware|[0X10000](https://github.com/ElectronicCats/ESP32Marauder/blob/master/esp32_marauder/esp32_marauder.ino.esp32s3.bin)|
+|Firmware|[0x10000](https://github.com/ElectronicCats/ESP32Marauder/blob/master/esp32_marauder/esp32_marauder.ino.esp32s3.bin)|
 
 ### Special Firmware mod file for Electronic Cats Flipper Add-On: Marauder Spoof
 > [!IMPORTANT]
