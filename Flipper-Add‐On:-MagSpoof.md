@@ -33,7 +33,10 @@ Making a comparison with the numbers on the front of the card, they are the same
 # What is MagSpoof Flipper Add-On?
 
 <p align="center">
-<img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ae4eff6c-743c-44c2-b9fe-d8a746fea47f" width=600>
+    <img src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/ae4eff6c-743c-44c2-b9fe-d8a746fea47f" width=600>
+    <div align="center">
+        <sup><sub>MagSpoof Flipper Add-On</sub></sup>
+    </div>
 <p>
 
 This Add-On gives the Flipper the functionality of the famous MagSpoof. We use the same components and improvements from our [MagSpoof](https://github.com/ElectronicCats/magspoof) versions, now adapted to the Flipper.
