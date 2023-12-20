@@ -5,7 +5,7 @@
 * [**Home**](https://github.com/ElectronicCats/flipper-shields/wiki)
 
 * [**Flipper Add‐On: MagSpoof**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
-  * [Magnetic Stripes](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#how-do-magnetic-stripes-work)
+  * [How do Magnetic Stripes work?](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#how-do-magnetic-stripes-work)
   * [MagSpoof Flipper Add-On](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#magspoof-flipper-add-on)
 
 * [**Flipper Add‐On: Marauder ‐ Marauder Spoof**](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof)
