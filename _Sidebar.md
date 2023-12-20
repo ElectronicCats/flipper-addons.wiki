@@ -4,18 +4,30 @@
 
 * [**Home**](https://github.com/ElectronicCats/flipper-shields/wiki)
 
+***
+
 * [**Flipper Add‐On: MagSpoof**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
   * [How do Magnetic Stripes work?](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#how-do-magnetic-stripes-work)
   * [MagSpoof Flipper Add-On](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#magspoof-flipper-add-on)
+
+***
 
 * [**Flipper Add‐On: Marauder ‐ Marauder Spoof**](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof)
   * [Marauder-Marauder Spoof's technologies](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#how-flipper-add-on-marauder-marauder-spoofs-technologies-works)
     * [Marauder](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#marauder)
     * [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#magspoof)
-  * [Flipper Add‐On: Marauder and Flipper Add‐On: Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#flipper-addon-marauder-and--flipper-addon-marauder-spoof)
+  * [Flipper Add‐On: Marauder](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#flipper-add-on-marauder)
+  * [Flipper Add‐On: Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#flipper-add-on-marauder-spoof)
+  * [Understanding Flipper Add-On: Marauder and Flipper Add-On: Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#understanding-flipper-add-on-marauder-and-flipper-add-on-marauder-spoof)
+    * [Buttons on Flipper Add-On: Marauder and Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#buttons-on-flipper-add-on-marauder-and-marauder-spoof)
+      * [Enter Bootloader mode](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#enter-bootloader-mode)
+  * [First steps with Marauder](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#first-steps-with-marauder)
+  *[Examples](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#examples)
 
+***
 
 * [**Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
   
+***
 
 * [**FAQs**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-FAQs)
