@@ -15,4 +15,7 @@
   * [Flipper Add‐On: Marauder and Flipper Add‐On: Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof#flipper-addon-marauder-and--flipper-addon-marauder-spoof)
 
 
-* [**FAQs**](https://github.com/ElectronicCats/BomberCat/wiki/6.-FAQs)
+* [**Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
+  
+
+* [**FAQs**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-FAQs)
