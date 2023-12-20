@@ -1,7 +1,7 @@
 **Welcome to the Flipper Shields wiki!**
 
 <p align="center">
-<a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-MagSpoof">
+<a href="https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof">
 	<img src="https://user-images.githubusercontent.com/44976441/263823779-ae4eff6c-743c-44c2-b9fe-d8a746fea47f.png" width="40%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-magspoof/"> 
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-Marauder-Spoof">
+<a href="https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof">
 	<img src="https://user-images.githubusercontent.com/107638696/263121880-57f0e72d-e7b1-4538-8aaf-9c5c2a05b529.png" width="42%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-SubGhz">
+<a href="https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz">
 	<img src="https://user-images.githubusercontent.com/107638696/263122210-5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6.png" width="43%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-subghz/"> 
