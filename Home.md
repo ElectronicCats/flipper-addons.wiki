@@ -13,11 +13,12 @@
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof">
 	<img src="https://user-images.githubusercontent.com/107638696/263121880-57f0e72d-e7b1-4538-8aaf-9c5c2a05b529.png" width="42%">
+        <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ce84d316-883a-4bc6-9670-ca28a5199a3c" width="40%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
         <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
         </a>
-<br> Marauder Spoof Add-On
+<br> Marauder and Marauder Spoof Add-Ons
 </p>
 
 <p align="center">
