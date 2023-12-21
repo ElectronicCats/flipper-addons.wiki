@@ -37,7 +37,19 @@
 ***
 
 # [**Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
+  * [**How does Flipper Add-On SubGHz' technologies work?**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#how-does-flipper-add-on-subghz-technologies-work)
+    * [SubGHz](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#subghz)
+    * [LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#lora)
+  * [**Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#flipper-addon-subghz)
+    * [Tech Specs](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#tech-specs)
+  * [**Understanding Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#understanding-flipper-addon-subghz)
+    * [Connecting your Add-On to Flipper](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#connecting-your-add-on-to-flipper-1)
+  * [First steps with Flipper Add‐On: SubGHz](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#first-steps-with-flipper-addon-subghz)
   
+***
+
+
+
 ***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-FAQs)
