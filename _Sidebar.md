@@ -41,3 +41,4 @@
 ***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-FAQs)
+  * [**How does Flipper Add-On SubGHz' technologies work?**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz-New#how-does-flipper-add-on-subghz-technologies-work)
