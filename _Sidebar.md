@@ -7,8 +7,15 @@
 ***
 
 # [**Flipper Add‐On: MagSpoof**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
-  * [How do Magnetic Stripes work?](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#how-do-magnetic-stripes-work)
-  * [MagSpoof Flipper Add-On](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#magspoof-flipper-add-on)
+  * [**How do Magnetic Stripes work?**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#how-do-magnetic-stripes-work)
+  * [**MagSpoof Flipper Add-On**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#magspoof-flipper-add-on)
+    * [Tech Specs](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#tech-specs)
+  * [**Understanding MagSpoof Flipper Add-On**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#understanding-magspoof-flipper-add-on)
+    * [Buttons on Flipper Add-On: MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#buttons-on-flipper-add-on-magspoof)
+  * [**First steps with the Flipper Add-On MagSpoof**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#first-steps-with-the-flipper-add-on-magspoof)
+    * [Obtain your magstripe card's tracks](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#obtain-your-magstripe-cards-tracks)
+  * [**Example**](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#example)
+
 
 ***
 
