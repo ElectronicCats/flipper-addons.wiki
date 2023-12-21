@@ -5,7 +5,7 @@
 	<img src="https://user-images.githubusercontent.com/44976441/263823779-ae4eff6c-743c-44c2-b9fe-d8a746fea47f.png" width="40%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-magspoof/"> 
-        <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
+        <img width="20%" src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
         </a>
 <br> MagSpoof Add-On
 </p>
@@ -16,7 +16,7 @@
         <img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/ce84d316-883a-4bc6-9670-ca28a5199a3c" width="40%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-marauder_spoof/"> 
-        <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
+        <img width="20%" src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
         </a>
 <br> Marauder and Marauder Spoof Add-Ons
 </p>
@@ -26,7 +26,7 @@
 	<img src="https://user-images.githubusercontent.com/107638696/263122210-5f1afe7b-b9d0-46ab-9e39-cdda5dc1a4b6.png" width="43%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-subghz/"> 
-        <img width="20%" src="https://electroniccats.com/wp-content/uploads/badge_store.png"/>
+        <img width="20%" src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
         </a>
 <br> SubGhz LoRa Add-On
 </p>
