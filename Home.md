@@ -38,9 +38,9 @@
 Our collection of add-ons for Flipper, electronic boards that add extra functions to the most famous hacking board.
 What you will find:
 
-* [Marauder Spoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-Marauder-Spoof)
-* [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-MagSpoof)
-* [SubGhz LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/Flipper-Add%E2%80%90On:-SubGiga)
+* [Marauder Spoof and Marauder](https://github.com/ElectronicCats/flipper-shields/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof)
+* [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
+* [SubGhz LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 
 Coming soon:
 
