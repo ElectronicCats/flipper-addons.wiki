@@ -46,13 +46,22 @@
   * [**Understanding Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#understanding-flipper-addon-subghz)
     * [Connecting your Add-On to Flipper](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#connecting-your-add-on-to-flipper-1)
   * [First steps with Flipper Add‐On: SubGHz](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#first-steps-with-flipper-addon-subghz)
-  
+ 
+***
+
+# [**Flipper Add‐On: rs485modbus**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-rs485modbus)
+  * [**What is RS485?**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-rs485modbus#what-is-rs485)
+  * [**What is the Modbus Protocol & How Does It Work?**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-rs485modbus#what-is-the-modbus-protocol--how-does-it-work)
+    * [**Requirements**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-rs485modbus#requirements)
+    * [**Menus description**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-rs485modbus#menus-description)
+    * [**How to build a packet manually and send it**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-rs485modbus#how-to-build-a-packet-manually-and-send-it)
+ 
 ***
 
 # [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
   * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
   * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
-    * [Flash Unleashed firmware](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
+    * [**Flash Unleashed firmware**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
     * [**Finding the Apps**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#finding-the-apps)
 
 ***
