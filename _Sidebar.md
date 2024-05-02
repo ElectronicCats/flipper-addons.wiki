@@ -67,4 +67,4 @@
 ***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-FAQs)
-  * [**## All .pcap files are empty 🫙**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-FAQs#all-pcap-files-are-empty-)
+  * [**All .pcap files are empty 🫙**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-FAQs#all-pcap-files-are-empty-)
