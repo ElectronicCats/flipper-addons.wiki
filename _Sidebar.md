@@ -60,6 +60,18 @@
  
 ***
 
+# [**Flipper Add‐On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus)
+  * [**How does Flipper CAN Bus work?**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#how-does-can-bus-work)
+  * [**Flipper Add‐On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#flipper-addon-can-bus)
+    * [Tech Specs](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#tech-specs)
+  * [**Understanding Flipper Add‐On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#understanding-flipper-addon-can-bus)
+  * [**First steps with Flipper Add‐On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#first-steps-with-flipper-addon-can-bus)
+    * [Setting Up](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#setting-up)
+    * [Sniffing](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#sniffing)
+    * [Packet injection](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#packet-injection)
+
+***
+
 # [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
   * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
   * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
@@ -68,5 +80,5 @@
 
 ***
 
-# [**FAQs**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-FAQs)
-  * [**All .pcap files are empty**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-FAQs#all-pcap-files-are-empty)
+# [**FAQs**](https://github.com/ElectronicCats/flipper-shields/wiki/7.-FAQs)
+  * [**All .pcap files are empty**](https://github.com/ElectronicCats/flipper-shields/wiki/7.-FAQs#all-pcap-files-are-empty)
