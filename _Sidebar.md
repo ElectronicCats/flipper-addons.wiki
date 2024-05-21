@@ -60,11 +60,11 @@
  
 ***
 
-# [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
-  * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
-  * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
-    * [**Flash Unleashed firmware**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
-    * [**Finding the Apps**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#finding-the-apps)
+# [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
+  * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
+  * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
+    * [**Flash Unleashed firmware**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
+    * [**Finding the Apps**](https://github.com/ElectronicCats/flipper-shields/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#finding-the-apps)
 
 ***
 
