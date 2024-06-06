@@ -35,7 +35,7 @@
 <a href="https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/40640735/449ecb03-ef01-40e7-8c83-a89afc3baa88" width="43%">
 </a>
-        <a href="[link a la tienda](https://electroniccats.com/store/flipper-add-on-rs485-modbus/)"> 
+        <a href="https://electroniccats.com/store/flipper-add-on-rs485-modbus/"> 
         <img width="20%" src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
         </a>
 <br> Modbus Add-On
