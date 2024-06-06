@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-rs485modbus">
+<a href="https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus">
 	<img src="https://github.com/ElectronicCats/flipper-shields/assets/40640735/449ecb03-ef01-40e7-8c83-a89afc3baa88" width="43%">
 </a>
         <a href="link a la tienda"> 
