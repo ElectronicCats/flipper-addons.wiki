@@ -54,9 +54,13 @@
 # [**Flipper Add‐On: Modbus**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus)
   * [**What is RS485?**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#what-is-rs485)
   * [**What is the Modbus Protocol & How Does It Work?**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#what-is-the-modbus-protocol--how-does-it-work)
-    * [**Requirements**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#requirements)
-    * [**Menus description**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#menus-description)
-    * [**How to build a packet manually and send it**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#how-to-build-a-packet-manually-and-send-it)
+  * [**Requirements**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#requirements)
+  * [**Menus description**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#menus-description)
+    * [**Main Menu**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#main-menu)
+    * [**Settings Menu**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#settings-menu)
+    * [**Sender Menu**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#sender-menu)
+    * [**Read LOG**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#read-log)
+  * [**How to build a packet manually and send it**](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus#how-to-build-a-packet-manually-and-send-it)
  
 ***
 
