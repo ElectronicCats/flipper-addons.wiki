@@ -62,7 +62,7 @@ What you will find:
 * [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
 * [SubGhz LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 * [RS485 Modbus](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus)
-* [CANbus](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus)
+* [CAN bus](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus)
 
 Coming soon:
 
