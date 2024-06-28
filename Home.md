@@ -33,12 +33,23 @@
 
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus">
-	<img src="https://github.com/ElectronicCats/flipper-shields/assets/40640735/449ecb03-ef01-40e7-8c83-a89afc3baa88" width="43%">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/9aaf2083-e052-454c-b04a-ac05942dee15" width="35%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-rs485-modbus/"> 
         <img width="20%" src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
         </a>
 <br> Modbus Add-On
+</p>
+
+
+<p align="center">
+<a href="https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus">
+	<img src="https://github.com/ElectronicCats/flipper-shields/assets/107638696/5277392e-86c9-4ac1-b7d5-08429478e422" width="35%">
+</a>
+        <a href="https://electroniccats.com/store/flipper-addon-canbus/"> 
+        <img width="20%" src="https://github.com/ElectronicCats/flipper-shields/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
+        </a>
+<br> CAN bus Add-On
 </p>
 
 ***
@@ -51,8 +62,8 @@ What you will find:
 * [MagSpoof](https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
 * [SubGhz LoRa](https://github.com/ElectronicCats/flipper-shields/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 * [RS485 Modbus](https://github.com/ElectronicCats/flipper-shields/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus)
+* [CANbus](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CANbus)
 
 Coming soon:
 
 * UWB
-* CanBus
