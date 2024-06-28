@@ -69,6 +69,7 @@
   * [**Flipper Add‐On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#flipper-addon-can-bus)
     * [Tech Specs](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#tech-specs)
   * [**Understanding Flipper Add‐On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#understanding-flipper-addon-can-bus)
+    * [CAN bus Add-On pinout](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus#flipper-shield-can-bus-pinout)
   * [**First steps with Flipper Add‐On: CAN Bus**](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#first-steps-with-flipper-addon-can-bus)
     * [Setting Up](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#setting-up)
     * [Sniffing](https://github.com/ElectronicCats/flipper-shields/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#sniffing)
