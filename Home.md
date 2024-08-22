@@ -1,5 +1,7 @@
 **Welcome to the Flipper Shields wiki!**
 
+This wiki, the same way as the repository, is focused on the hardware. Check the app repositories for more information about them.
+
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-shields/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof">
 	<img src="https://user-images.githubusercontent.com/44976441/263823779-ae4eff6c-743c-44c2-b9fe-d8a746fea47f.png" width="40%">
@@ -67,3 +69,8 @@ What you will find:
 Coming soon:
 
 * UWB
+
+Visit the wikis for the apps:
+* [**Flipper SX1262 LoRa Wiki**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki)
+* [**Flipper RS485 ModBus App**](https://github.com/ElectronicCats/flipper-rs485modbus)
+* [**Flipper CANBUS App**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS)
