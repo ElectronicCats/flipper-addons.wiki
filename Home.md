@@ -4,7 +4,7 @@ This wiki, the same way as the repository, is focused on the hardware. Check the
 
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-addons/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof">
-	<img src="https://github.com/user-attachments/assets/c0fa5a73-214c-410b-a50e-7cbb9a060651" width="40%">
+	<img src="https://github.com/user-attachments/assets/c0fa5a73-214c-410b-a50e-7cbb9a060651" width="50%">
 </a>
         <a href="https://electroniccats.com/store/flipper-add-on-magspoof/"> 
         <img width="20%" src="https://github.com/ElectronicCats/flipper-addons/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
