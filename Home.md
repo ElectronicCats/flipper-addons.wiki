@@ -70,6 +70,8 @@ Coming soon:
 
 * UWB
 
+Find 3D case files for your boards so you can print them here: https://github.com/ElectronicCats/flipper-addons/tree/main/case
+
 Visit the wikis for the apps:
 * [**Flipper SX1262 LoRa Wiki**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki)
 * [**Flipper RS485 ModBus App**](https://github.com/ElectronicCats/flipper-rs485modbus)
