@@ -87,5 +87,5 @@
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs)
   * [**All .pcap files are empty**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#all-pcap-files-are-empty)
-  * [I need a case for my board](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#i-need-a-case-for-my-board)
-  * [My question is not here!](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#my-question-is-not-here-%EF%B8%8F)
+  * [**I need a case for my board**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#i-need-a-case-for-my-board)
+  * [**My question is not here!**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#my-question-is-not-here-%EF%B8%8F)
