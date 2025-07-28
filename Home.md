@@ -63,7 +63,7 @@ This wiki, the same way as the repository, is focused on the hardware. Check the
         <a href="https://electroniccats.com/store/flipper-zero-add-on-ethernet/"> 
         <img width="20%" src="https://github.com/ElectronicCats/flipper-addons/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
         </a>
-<br> CAN bus Add-On
+<br> Ethernet Add-On
 </p>
 
 
@@ -78,6 +78,7 @@ What you will find:
 * [SubGhz LoRa](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 * [RS485 Modbus](https://github.com/ElectronicCats/flipper-addons/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus)
 * [CAN bus](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus)
+* [Ethernet](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
 
 Coming soon:
 
@@ -87,3 +88,4 @@ Visit the wikis for the apps:
 * [**Flipper SX1262 LoRa Wiki**](https://github.com/ElectronicCats/flipper-SX1262-LoRa/wiki)
 * [**Flipper RS485 ModBus App**](https://github.com/ElectronicCats/flipper-rs485modbus)
 * [**Flipper CANBUS App**](https://github.com/ElectronicCats/flipper-MCP2515-CANBUS)
+* [**Flipper Ethernet App**](https://github.com/ElectronicCats/flipper-ENC28J60-ethernet) Work In Progress :construction_worker:
