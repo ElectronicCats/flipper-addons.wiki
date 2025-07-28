@@ -77,15 +77,20 @@
 
 ***
 
-# [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
-  * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
-  * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
-    * [**Flash Unleashed firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
-    * [**Finding the Apps**](https://github.com/ElectronicCats/flipper-addons/wiki/6.-First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#finding-the-apps)
+# [**Flipper Add‐On: Ethernet**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
+  * [Tech Specs]()
 
 ***
 
-# [**FAQs**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs)
-  * [**All .pcap files are empty**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#all-pcap-files-are-empty)
-  * [**I need a case for my board**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#i-need-a-case-for-my-board)
-  * [**My question is not here!**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-FAQs#my-question-is-not-here-%EF%B8%8F)
+# [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
+  * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
+  * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
+    * [**Flash Unleashed firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
+    * [**Finding the Apps**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#finding-the-apps)
+
+***
+
+# [**FAQs**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs)
+  * [**All .pcap files are empty**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs#all-pcap-files-are-empty)
+  * [**I need a case for my board**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs#i-need-a-case-for-my-board)
+  * [**My question is not here!**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
