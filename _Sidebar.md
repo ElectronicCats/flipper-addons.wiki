@@ -5,6 +5,13 @@
 # [**Home**](https://github.com/ElectronicCats/flipper-addons/wiki)
 
 ***
+# [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
+  * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
+  * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
+    * [**Flash Unleashed firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
+    * [**Finding the Apps**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#finding-the-apps)
+
+***
 
 # [**Flipper Add‐On: MagSpoof**](https://github.com/ElectronicCats/flipper-addons/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
   * [**How do Magnetic Stripes work?**](https://github.com/ElectronicCats/flipper-addons/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof#how-do-magnetic-stripes-work)
@@ -79,14 +86,6 @@
 
 # [**Flipper Add‐On: Ethernet**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
   * [Tech Specs]()
-
-***
-
-# [**First Steps With Electronic Cats Flipper Add‐Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons)
-  * [**Flipper GPIO pins and Add-Ons**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-gpio-pins-and-add-ons)
-  * [**Flipper Firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flipper-firmware)
-    * [**Flash Unleashed firmware**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#flash-unleashed-firmware)
-    * [**Finding the Apps**](https://github.com/ElectronicCats/flipper-addons/wiki/First-Steps-With-Electronic-Cats-Flipper-Add%E2%80%90Ons#finding-the-apps)
 
 ***
 
