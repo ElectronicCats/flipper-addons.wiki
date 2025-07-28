@@ -54,6 +54,19 @@ This wiki, the same way as the repository, is focused on the hardware. Check the
 <br> CAN bus Add-On
 </p>
 
+## NEW
+
+<p align="center">
+<a href="https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet">
+	<img src="https://github.com/user-attachments/assets/ee0d643d-7c84-4af6-81d6-72556f2f6bc4" width="37%">
+</a>
+        <a href="https://electroniccats.com/store/flipper-zero-add-on-ethernet/"> 
+        <img width="20%" src="https://github.com/ElectronicCats/flipper-addons/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
+        </a>
+<br> CAN bus Add-On
+</p>
+
+
 ***
 
 
