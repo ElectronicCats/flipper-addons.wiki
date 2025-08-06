@@ -85,8 +85,16 @@
 ***
 
 # [**Flipper Add‐On: Ethernet**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
-  * [Tech Specs]()
-
+  * [**Flipper Add‐On: Ethernet**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#flipper-add-on-ethernet)
+    * [Tech Specs](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#tech-specs)
+  * [**Understanding Flipper Add‐On: Ethernet**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#understanding-flipper-addon-ethernet)
+    * [Connecting your Add-On to Flipper](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#connecting-your-add-on-to-flipper)
+  * [**First steps with Flipper Add‐On: Ethernet**](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#first-steps-with-flipper-addon-ethernet)
+    * [Sniffer](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#sniffer)
+    * [ARP Actions](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#arp-actions)
+    * [Read Caps](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#read-caps)
+    * [Settings](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet#settings)
+  
 ***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs)
