@@ -73,8 +73,8 @@ This wiki, the same way as the repository, is focused on the hardware. Check the
 Our collection of Add-Ons for Flipper, electronic boards that add extra functions to the most famous hacking board.
 What you will find:
 
-* [Marauder Spoof and Marauder](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof)
 * [MagSpoof](https://github.com/ElectronicCats/flipper-addons/wiki/1.-Flipper-Add%E2%80%90On:-MagSpoof)
+* [Marauder Spoof and Marauder](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof)
 * [SubGhz LoRa](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 * [RS485 Modbus](https://github.com/ElectronicCats/flipper-addons/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus)
 * [CAN bus](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus)
