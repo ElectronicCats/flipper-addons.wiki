@@ -53,8 +53,8 @@
   * [**Understanding Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#understanding-flipper-addon-subghz)
     * [Connecting your Add-On to Flipper](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#connecting-your-add-on-to-flipper-1)
   * [**First steps with Flipper Add‐On: SubGHz**](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#first-steps-with-flipper-addon-subghz)
-    * [SubGHz](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#subghz-1)
-    * [LoRa Relay](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#lora-1)
+    * [Linker Sub-GHz](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#linker-sub-ghz)
+    * [LoRa Relay](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz#lora-relay)
  
 ***
 
@@ -98,6 +98,7 @@
 ***
 
 # [**FAQs**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs)
+  * [**My Flipper crashes when using the SubGHz app**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs#my-flipper-crashes-when-using-the-subghz-app)
   * [**All .pcap files are empty**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs#all-pcap-files-are-empty)
   * [**I need a case for my board**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs#i-need-a-case-for-my-board)
   * [**My question is not here!**](https://github.com/ElectronicCats/flipper-addons/wiki/FAQs#my-question-is-not-here-%EF%B8%8F)
