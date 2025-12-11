@@ -26,7 +26,7 @@
 
 ***
 
-# [**Flipper Add‐On: Marauder ‐ Marauder Spoof**](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof)
+# [**Flipper Add‐On: Marauder & Marauder Spoof**](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof)
   * [**Marauder - Marauder Spoof's technologies**](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#how-flipper-add-on-marauder-marauder-spoofs-technologies-works)
     * [Marauder](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#marauder)
     * [MagSpoof](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#magspoof)
@@ -37,10 +37,7 @@
       * [Enter Bootloader mode](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#enter-bootloader-mode)
   * [**First steps with Marauder**](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#first-steps-with-marauder)
     * [Flash ESP32-S3 firmware](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#flash-firmware-on-the-esp32-s3-module)
-  * [**Examples**](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#examples)
-    * [Evil Portal](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#evil-portal)
-    * [Marauder](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#marauder-1)
-      * [Marauder workflow examples](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#marauder-workflow-examples)
+  * [**Marauder App**](https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-&-Marauder-Spoof#marauder-app)
 
 ***
 
