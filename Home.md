@@ -14,8 +14,8 @@ This wiki, the same way as the repository, is focused on the hardware. Check the
 
 <p align="center">
 <a href="https://github.com/ElectronicCats/flipper-addons/wiki/2.-Flipper-Add%E2%80%90On:-Marauder-%E2%80%90-Marauder-Spoof">
-	<img src="https://user-images.githubusercontent.com/107638696/263121880-57f0e72d-e7b1-4538-8aaf-9c5c2a05b529.png" width="42%">
-        <img src="https://github.com/ElectronicCats/flipper-addons/assets/107638696/ce84d316-883a-4bc6-9670-ca28a5199a3c" width="40%">
+	<img src="https://github.com/user-attachments/assets/e996788d-f8c5-45b8-a9f4-4d7348b8260a" width="42%">
+        <img src="https://github.com/ElectronicCats/flipper-addons/assets/107638696/ce84d316-883a-4bc6-9670-ca28a5199a3c" width="35%">
 </a>
         <a href="https://electroniccats.com/?s=Flipper+Marauder&post_type=product&product_cat="> 
         <img width="20%" src="https://github.com/ElectronicCats/flipper-addons/assets/44976441/0c617467-052b-4ab1-a3b9-ba36e1f55a91"/>
