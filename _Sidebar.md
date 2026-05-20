@@ -78,7 +78,7 @@
     * [Setting Up](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#setting-up)
     * [Sniffing](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#sniffing)
     * [Packet injection](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-Bus#packet-injection)
-  * [Tutorials](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus#tutorials)
+  * [**Tutorials**](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus#tutorials)
 
 ***
 
