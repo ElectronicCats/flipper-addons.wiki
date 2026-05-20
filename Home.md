@@ -55,7 +55,7 @@ This wiki, the same way as the repository, is focused on the hardware. Check the
 </p>
 
 <p align="center">
-<a href="https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet">
+<a href="https://github.com/ElectronicCats/flipper-addons/wiki/6.-Flipper-Add%E2%80%90On:-Ethernet">
 	<img src="https://github.com/user-attachments/assets/ee0d643d-7c84-4af6-81d6-72556f2f6bc4" width="37%">
 </a>
         <a href="https://electroniccats.com/store/flipper-zero-add-on-ethernet/"> 
@@ -76,7 +76,7 @@ What you will find:
 * [SubGhz LoRa](https://github.com/ElectronicCats/flipper-addons/wiki/3.-Flipper-Add%E2%80%90On:-SubGHz)
 * [RS485 Modbus](https://github.com/ElectronicCats/flipper-addons/wiki/4.-Flipper-Add%E2%80%90On:-RS485-Modbus)
 * [CAN bus](https://github.com/ElectronicCats/flipper-addons/wiki/5.-Flipper-Add%E2%80%90On:-CAN-bus)
-* [Ethernet](https://github.com/ElectronicCats/flipper-addons/wiki/7.-Flipper-Add%E2%80%90On:-Ethernet)
+* [Ethernet](https://github.com/ElectronicCats/flipper-addons/wiki/6.-Flipper-Add%E2%80%90On:-Ethernet)
 
 Coming soon:
 
